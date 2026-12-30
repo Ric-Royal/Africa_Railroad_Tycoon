@@ -47,6 +47,31 @@ The documents in `design` describe production ambitions and the original motion 
 
 ## Local build
 
+### Get the source and historical maps
+
+Use Git with Git LFS installed. The full January 2020 road, railway and building databases total about 1.67 GB. A source ZIP may contain only their small pointer files. On a fresh Windows machine with an empty destination on E, run these PowerShell commands.
+
+```powershell
+Set-Location E:\
+git clone https://github.com/Ric-Royal/Africa_Railroad_Tycoon.git
+Set-Location .\Africa_Railroad_Tycoon
+git lfs install --local
+git lfs pull
+git lfs fsck
+```
+
+The original laptop already has this working copy. For an existing clone, run the last three commands in the project folder. The [atlas inventory](game/data/NETWORK.txt) lists file checksums and credits. The [world compiler](tools/world/README.md#january-2020-historical-atlas) documents how to reproduce the map from the original extract. Map data © OpenStreetMap contributors, available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+
+### Prepare the Windows toolchain
+
+The export scripts use the fixed path `E:\Africa_Railroad_Tycoon`. For a fresh installation, set up these dependencies there. Git excludes local tools, exports, backups and player saves.
+
+* Install the Windows x64 .NET 10 SDK under `.build\sdk` with `dotnet.exe` at its root. The existing build uses SDK 10.0.405.
+* Extract the Godot 4.8 stable .NET editor into `.build\Godot_v4.8-stable_mono_win64`. Create an empty `_sc_` file beside the editor executable for self-contained mode. Install the matching .NET export templates in `editor_data\export_templates\4.8.stable.mono` inside that directory.
+* The game resolves packages from the editor's `GodotSharp\Tools\nupkgs` folder. For the Windows export, place the matching .NET x64 runtime packages there too. This build uses version 10.0.16 of `Microsoft.NETCore.App.Runtime.win-x64`, `Microsoft.AspNetCore.App.Runtime.win-x64` and `Microsoft.WindowsDesktop.App.Runtime.win-x64`.
+
+### Build and test
+
 Use PowerShell in `E:\Africa_Railroad_Tycoon`. Load `. .\tools\Environment.ps1` before running project commands. The build, data update and test scripts use the E installation, including SDK, packages, downloads, local caches and temporary files. Keep game updates and future installations on E. Use the existing desktop shortcut. The old D locations are compatibility links. Never replace `play\Saves` with a build or test folder.
 
 To verify new facilities and alignment changes in the installed client, run `-- --audit-game --terminals`. The script uses an isolated QA directory and tests save compatibility against any pre-update copies in `.build\backups\pre-harbours`.
