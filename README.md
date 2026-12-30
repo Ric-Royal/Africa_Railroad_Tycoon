@@ -22,6 +22,7 @@ Select two markets under **Build** and open **Compare routes**. You can draw an 
 
 * [Player guide](tools/release/How%20to%20play.txt)
 * [Track editor screenshot](design/screenshots/newAlignment.png)
+* [Original game design brief](output/pdf/Africa-by-Rail.pdf) and [coffee shipment motion study](output/Coffee-Service.mp4)
 * [Geography and data sources](game/data/CREDITS.txt)
 * [Road, railway and settlement archive](game/data/NETWORK.txt)
 * [Individual freight route matches and exceptions](game/data/CORRIDORS.txt)

@@ -7,6 +7,8 @@
 *.gz binary
 *.ico binary
 *.zip binary
+*.pdf binary
+*.mp4 binary
 # The scenario and atlas inventories have byte-specific checksums.
 /game/data/world.json -text
 /game/data/*.tsv -text

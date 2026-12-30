@@ -1,6 +1,10 @@
 # Local SDK, editor, caches, test exports and downloaded source archives
 /.build/
-/output/
+/output/*
+!/output/Coffee-Service.mp4
+!/output/pdf/
+/output/pdf/*
+!/output/pdf/Africa-by-Rail.pdf
 /tools/world/raw/
 .godot/
 .mono/
