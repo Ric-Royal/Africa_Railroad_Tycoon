@@ -1,0 +1,111 @@
+AFRICA BY RAIL
+==============
+Offline campaign geography and historical context
+
+The historical atlas, landscape and routing update adds four data sources
+to the base campaign. NETWORK.txt describes the January 2020 railway,
+road, place and building records. CORRIDORS.txt itemises freight services
+matched with mapped infrastructure and records the remaining estimates.
+GROUND.txt describes the finer terrain and 2020 land-cover layers.
+The original world database and fallback grid are documented below.
+
+The supplied world.json database incorporates © OpenStreetMap contributors.
+It is available under the Open Database License (ODbL) v1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+The machine-readable database accompanies this notice. Keep the attribution
+and licence with redistributed versions of the database. These data terms
+apply to the map database, separately from the game code and artwork.
+
+OpenStreetMap data were retrieved from the Geofabrik historical extracts.
+The build selects principal road links and railways, finds routes between
+market centres, simplifies the paths and combines them with other sources.
+In the base world.json, 34 alignments use these extracts covering Kenya, Ghana, Namibia, Senegal
+and The Gambia.
+
+https://download.geofabrik.de/africa/kenya-200101.osm.pbf
+https://download.geofabrik.de/africa/ghana-200101.osm.pbf
+https://download.geofabrik.de/africa/namibia-200101.osm.pbf
+https://download.geofabrik.de/africa/senegal-and-gambia-200101.osm.pbf
+
+Made with Natural Earth, public domain.
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Natural Earth provides coastlines, national outlines, major lakes, selected
+urban population estimates and 345 simplified road and railway alignments.
+These layers come from different years. Country and territory names are
+map labels for play. Their use expresses no position on disputed boundaries.
+
+Terrain and rivers
+------------------
+The fallback terrain.bin uses the GMT Earth Relief 6 arcminute grid, derived from
+SRTM15+ v2.7, resampled to 5 arcminutes and clipped around Africa.
+Reference: Tozer, B., Sandwell, D. T., Smith, W. H. F., Olson, C.,
+Beale, J. R. and Wessel, P. (2019). Global bathymetry and topography at
+15 arc sec: SRTM15+. Earth and Space Science 6, 1847-1864.
+DOI 10.1029/2019EA000658.
+https://www.generic-mapping-tools.org/remote-datasets/earth-relief.html
+https://topex.ucsd.edu/cgi-bin/get_srtm15.cgi
+
+Major rivers use Natural Earth's 1:50 million river centre lines.
+https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-rivers-lake-centerlines/
+
+Elevation is smoothed at regional scale. The water mask represents selected
+rivers, coasts and major lakes. Narrow channels, small islands, steep passes
+and local terrain can differ from what appears on the map.
+
+Understanding the campaign
+--------------------------
+There are 252 African market centres and 14 international gateways. A market
+may stand for a port, a city and its surrounding producers. Populations use
+Natural Earth's POP2020 projections where available and compatible with the
+market area, with approximate scenario values elsewhere. No population total
+should be read as a national census. Goods indicate sample local industries
+and exports, including exports originating in the surrounding region.
+
+The network models freight corridors at strategic scale. Routes can combine
+local transfers, historical alignments and estimated paths. Airports and
+seaports can represent nearby terminals serving a wider district. Sea lanes
+include the Suez Canal and navigable estuaries that can appear as land on
+the small-scale map. A line may include a transshipment or ferry crossing.
+
+Existing traffic, open services, rail gauges, capacity, tariffs, through rates
+and journey times are simplified assumptions. In particular this is a
+selective representation of transport around 2020, not a census of operating
+lines or scheduled services. Future changes and geopolitical incidents are
+simulated scenarios. This map is unsuitable for navigation or investment.
+
+Selected reference material
+---------------------------
+World Bank, 2020 overview of African rail services, map on PDF page 8
+https://documents1.worldbank.org/curated/en/104881601018924681/pdf/Modern-Railway-Services-in-Africa-Building-Traffic-Building-Value.pdf#page=8
+
+World Bank, Railways in Sub-Saharan Africa, 2009, regional gauges
+https://documents1.worldbank.org/curated/en/774201468767664959/pdf/491930REPLACEM10Sector0Review0Final.pdf#page=80
+
+Tanzania-Zambia Railway Authority, Freight Logistics
+https://mail.tazarasite.com/freight-logistics
+
+Southern African Development Community, Transport Sector Plan
+https://www.sadc.int/sites/default/files/2021-08/Regional_Infrastructure_Development_Master_Plan_Transport_Sector_Plan.pdf#page=144
+
+Kenya Pipeline Company, 2020 report, Kenyan Parliament archive
+https://libraryir.parliament.go.ke/server/api/core/bitstreams/14b74d35-a81f-48ac-8848-3ddaa889c1d5/content#page=77
+
+World Bank, TAZAMA pipeline
+https://documents1.worldbank.org/curated/en/648561468335442560/pdf/Zambia-Tazama-Pipeline-Rehabilitation-Engineering-Project.pdf#page=16
+
+World Bank, West African Gas Pipeline
+https://documents1.worldbank.org/curated/en/379381468010246002/pdf/ISDS0P082502.pdf#page=1
+
+African Union, AfCFTA trading start
+https://au.int/en/newsevents/20210112/press-briefing-status-afcfta
+
+Satellite layer
+---------------
+NASA Earth Observatory, Blue Marble: Next Generation with Topography.
+The July 2004 global composite is a static geographic backdrop. It does
+not show changes in land cover or weather during the campaign.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/
+https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography/july/world.topo.200407.3x5400x2700.jpg

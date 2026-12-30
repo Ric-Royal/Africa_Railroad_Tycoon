@@ -1,0 +1,56 @@
+Natural Earth POP2020 urban centres, thousands of people. Other markets use scenario estimates from markets.txt and west_north.txt.
+Abidjan
+Abuja
+Accra
+Addis Ababa
+Alexandria
+Algiers
+Antananarivo
+Bamako
+Benin City
+Brazzaville
+Cairo
+Cape Town
+Casablanca
+Conakry
+Cotonou
+Dakar
+Dar es Salaam
+Douala
+Durban
+Freetown
+Harare
+Huambo
+Ibadan
+Johannesburg
+Kampala
+Kananga
+Kano
+Karachi
+Khartoum
+Kigali
+Kinshasa
+Kumasi
+Lagos
+Lomé
+Luanda
+Lubumbashi
+Maiduguri
+Marrakesh
+Marseille
+Mbuji-Mayi
+Mogadishu
+Mombasa
+Monrovia
+Mumbai
+N'Djamena
+Nairobi
+New York
+Niamey
+Oran
+Ouagadougou
+Port Elizabeth
+Rabat
+Santos
+Shanghai
+Singapore

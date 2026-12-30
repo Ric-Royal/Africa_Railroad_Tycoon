@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.sln text eol=crlf
+*.bin binary
+*.idx binary
+*.png binary
+*.jpg binary
+*.gz binary
+*.ico binary
+*.zip binary
+# The scenario and atlas inventories have byte-specific checksums.
+/game/data/world.json -text
+/game/data/*.tsv -text

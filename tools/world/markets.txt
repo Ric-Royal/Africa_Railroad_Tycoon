@@ -1,0 +1,187 @@
+# Regional market centres. name|lon|lat|fallback thousands|A airport P seaport|local production or export basket
+# Port markets are anchored at the waterfront. Coordinates describe the game terminal, not residential centres.
+[Kenya]
+Nairobi|36.82|-1.29|4400|A|Tea Coffee Textiles Machinery Food
+Mombasa|39.652|-4.065|1250|AP|Fuel Fish Cement Chemicals
+Naivasha|36.43|-0.72|200||Fruit Food
+Nakuru|36.07|-0.29|570||Grain Food Fertilizer
+Eldoret|35.28|0.51|480|A|Grain Food Tea
+Kisumu|34.75|-0.1|400|A|Fish Food Cotton
+Voi|38.56|-3.39|54||Fruit Food
+Malaba|34.275|0.633|35||Grain
+Garissa|39.65|-0.46|160||Food
+[Uganda]
+Kampala|32.58|0.32|3200|A|Coffee Tea Food Cement
+Jinja|33.2|0.43|250||Steel Food Textiles
+Gulu|32.3|2.77|150|A|Cotton Grain
+Mbarara|30.65|-0.61|240||Food Fruit Coffee
+[Tanzania]
+Dar es Salaam|39.28|-6.83|6600|AP|Cement Food Textiles Chemicals
+Morogoro|37.66|-6.82|410||Food Fruit
+Dodoma|35.75|-6.17|420|A|Grain Fruit
+Mwanza|32.9|-2.52|860|A|Fish Cotton Gold
+Arusha|36.69|-3.37|520|A|Coffee Grain Fruit
+Moshi|37.34|-3.35|210||Coffee Fruit
+Tabora|32.8|-5.02|270||Timber Grain
+Kigoma|29.63|-4.88|230|A|Fish Timber
+Mbeya|33.45|-8.9|600|A|Coffee Tea Grain Cement
+Tanga|39.11|-5.06|330|P|Cement Fruit
+Zanzibar|39.19|-6.155|610|AP|Fish Fruit
+[Rwanda]
+Kigali|30.06|-1.94|1380|A|Coffee Tea Food Cement
+Rubavu|29.26|-1.7|120||Tea Food
+[Burundi]
+Bujumbura|29.36|-3.38|1000|A|Coffee Tea Cotton Fish
+Gitega|29.92|-3.42|125||Coffee Grain
+[South Sudan]
+Juba|31.58|4.85|470|A|Food Timber Grain
+Bentiu|29.81|9.26|110||Oil
+[Ethiopia]
+Addis Ababa|38.76|9.03|4700|A|Coffee Textiles Food Vehicles
+Dire Dawa|41.86|9.59|370|A|Cement Coffee Fruit
+Hawassa|38.48|7.06|390|A|Textiles Coffee
+Mekelle|39.47|13.5|470|A|Cement Grain
+Gondar|37.47|12.61|380||Grain
+Gambela|34.58|8.25|70||Grain Cotton
+[Djibouti]
+Djibouti|43.13|11.599|610|AP|Fish Fuel
+[Eritrea]
+Asmara|38.93|15.33|950|A|Textiles Food
+Massawa|39.456|15.61|58|P|Fish Cement Copper
+[Somalia]
+Mogadishu|45.339|2.027|2280|AP|Fish Fruit Food
+Kismayo|42.55|-0.37|230|P|Fish Fruit
+Hargeisa|44.06|9.56|1000|A|Food
+Berbera|44.99|10.44|90|P|Fish Food
+Bosaso|49.18|11.29|390|AP|Fish
+[Sudan]
+Khartoum|32.56|15.6|5800|A|Food Textiles Fuel
+Atbara|33.99|17.7|130||Cement
+Port Sudan|37.225|19.6|570|AP|Oil Fish Gold
+El Obeid|30.22|13.18|500|A|Grain Food
+Wad Madani|33.52|14.41|360||Cotton Grain
+Nyala|24.89|12.05|760|A|Food Grain
+[DR Congo]
+Kinshasa|15.3|-4.33|14300|A|Food Textiles Cement
+Matadi|13.443|-5.821|410|P|Timber Food
+Lubumbashi|27.48|-11.66|2500|A|Copper Steel Chemicals
+Kolwezi|25.47|-10.72|560||Copper
+Kamina|24.99|-8.74|150||Grain Food
+Kananga|22.42|-5.9|1450|A|Food Timber
+Mbuji-Mayi|23.59|-6.14|2600|A|Food
+Kisangani|25.19|0.52|1270|A|Timber Coffee Fish
+Goma|29.23|-1.68|670|A|Coffee Food
+Bukavu|28.86|-2.5|1060||Coffee Tea Gold
+Kalemie|29.19|-5.95|200|A|Fish Food
+Ilebo|20.59|-4.33|110||Food Timber
+Mbandaka|18.26|0.05|450|A|Fish Timber
+[Congo]
+Brazzaville|15.27|-4.27|2400|A|Food Timber
+Pointe-Noire|11.843|-4.78|1200|AP|Oil Fuel Timber
+[Gabon]
+Libreville|9.5|0.29|830|AP|Timber Food Fish
+Franceville|13.58|-1.63|120|A|Timber Iron
+Port-Gentil|8.791|-0.714|150|AP|Oil Fuel
+[Cameroon]
+Douala|9.685|4.04|3600|AP|Cocoa Timber Fertilizer
+Yaoundé|11.52|3.87|4100|A|Cocoa Coffee Food
+Ngaoundéré|13.58|7.33|380||Cotton Grain
+Garoua|13.4|9.3|400|A|Cotton Food
+Kribi|9.87|2.72|90|P|Oil Timber Fish
+[Equatorial Guinea]
+Malabo|8.776|3.761|290|AP|Gas Oil Cocoa
+Bata|9.755|1.86|290|AP|Timber Fish
+[Central African Republic]
+Bangui|18.56|4.37|900|A|Timber Cotton Coffee
+Bouar|15.6|5.94|60||Food Timber
+[Chad]
+N'Djamena|15.06|12.12|1400|A|Food Cotton Fuel
+Doba|16.85|8.65|60||Oil Cotton
+Moundou|16.07|8.57|200||Cotton Food
+Abéché|20.83|13.83|130||Grain
+[Zambia]
+Lusaka|28.29|-15.42|2750|A|Cement Food Chemicals
+Ndola|28.64|-12.97|540|A|Fuel Copper Cement
+Kitwe|28.21|-12.81|700||Copper Steel
+Kapiri Mposhi|28.68|-13.97|110||Grain Timber
+Livingstone|25.86|-17.85|180|A|Food Timber
+Nakonde|32.76|-9.34|64||Grain
+Chipata|32.65|-13.64|155||Cotton Grain
+[Malawi]
+Lilongwe|33.78|-13.97|1130|A|Grain Textiles
+Blantyre|35.02|-15.79|920|A|Tea Coffee Textiles
+Mzuzu|34.02|-11.46|230||Timber Coffee
+[Zimbabwe]
+Harare|31.05|-17.83|1650|A|Food Textiles Fertilizer
+Bulawayo|28.58|-20.16|670|A|Steel Textiles Machinery
+Mutare|32.65|-18.97|230||Fruit Timber Fuel
+Hwange|26.5|-18.36|50||Coal
+Beitbridge|30|-22.22|55||Food
+[Mozambique]
+Maputo|32.563|-25.98|1140|AP|Gas Cement Food
+Beira|34.834|-19.829|600|AP|Fish Fuel Timber
+Tete|33.59|-16.16|320||Coal
+Nampula|39.27|-15.12|830|A|Cotton Fruit
+Nacala|40.67|-14.54|270|P|Coal Fish
+Pemba|40.515|-12.97|260|AP|Timber Fish
+Inhambane|35.39|-23.86|90||Gas Fruit
+[Angola]
+Luanda|13.248|-8.795|8300|AP|Oil Fuel Cement Food
+Lobito|13.551|-12.34|410|P|Fish Fuel
+Huambo|15.74|-12.78|840|A|Grain Fruit
+Luena|19.9|-11.78|350||Timber Grain
+Malanje|16.35|-9.54|480||Cotton Food
+Lubango|13.49|-14.92|830|A|Grain Cement
+Moçâmedes|12.145|-15.19|290|P|Fish Food
+Cabinda|12.18|-5.55|720|AP|Oil Timber
+[Namibia]
+Windhoek|17.08|-22.56|440|A|Food Machinery
+Walvis Bay|14.5|-22.95|100|AP|Fish Fuel
+Keetmanshoop|18.13|-26.58|28||Food
+Tsumeb|17.72|-19.24|30||Copper Chemicals
+Oshikango|15.89|-17.4|30||Food
+Grootfontein|18.1|-19.57|30||Grain
+Lüderitz|15.15|-26.65|14|P|Fish
+[Botswana]
+Gaborone|25.91|-24.65|270|A|Food Textiles
+Francistown|27.51|-21.17|110|A|Gold Copper
+Palapye|27.13|-22.54|50||Coal
+Maun|23.42|-19.99|75|A|Food
+[South Africa]
+Johannesburg|28.05|-26.2|5800|A|Gold Steel Machinery Chemicals
+Pretoria|28.19|-25.75|2500||Vehicles Machinery Food
+Cape Town|18.44|-33.906|4600|AP|Fruit Fish Food Textiles
+Durban|31.027|-29.875|3200|AP|Vehicles Fuel Chemicals
+Richards Bay|32.055|-28.805|250|P|Coal Timber
+Port Elizabeth|25.642|-33.96|1270|AP|Vehicles Fruit
+East London|27.905|-33.025|570|AP|Vehicles Textiles
+Saldanha Bay|17.971|-33.03|40|P|Iron Fish
+Bloemfontein|26.22|-29.1|610|A|Grain Food
+Kimberley|24.76|-28.73|245||Grain Machinery
+Sishen|22.96|-27.78|25||Iron
+Polokwane|29.47|-23.9|440|A|Fruit Food
+Mbombela|30.98|-25.47|150||Timber Fruit
+Emalahleni|29.24|-25.87|450||Coal Steel
+Upington|21.25|-28.46|95|A|Fruit
+[Eswatini]
+Manzini|31.38|-26.51|120|A|Food Textiles Timber
+[Lesotho]
+Maseru|27.48|-29.31|340|A|Textiles Food
+[Madagascar]
+Antananarivo|47.52|-18.91|3400|A|Textiles Food
+Toamasina|49.425|-18.16|410|AP|Fruit Fish Fuel
+Mahajanga|46.31|-15.73|280|P|Fish Food
+Toliara|43.661|-23.36|200|AP|Cotton Fish
+Fianarantsoa|47.09|-21.45|200||Coffee Tea
+Manakara|48.016|-22.15|45||Coffee Fruit
+[Mauritius]
+Port Louis|57.497|-20.153|155|AP|Food Textiles Fish
+[Comoros]
+Moroni|43.24|-11.704|80|AP|Fruit Fish
+[Seychelles]
+Victoria|55.46|-4.62|30|AP|Fish Food
+[São Tomé and Príncipe]
+São Tomé|6.733|0.342|87|AP|Cocoa Fish
+[Cabo Verde]
+Praia|-23.5|14.908|165|AP|Fish Food
+Mindelo|-24.996|16.883|80|AP|Fish

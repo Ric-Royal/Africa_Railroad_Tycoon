@@ -1,0 +1,38 @@
+# Local SDK, editor, caches, test exports and downloaded source archives
+/.build/
+/output/
+/tools/world/raw/
+.godot/
+.mono/
+bin/
+obj/
+__pycache__/
+*.py[cod]
+*.log
+
+# Player installation, campaigns, preferences and backups
+/play/
+Saves/
+*.abr
+*.abr.*
+*.bak
+
+# Large map layers are published with the atlas release.
+# Run tools/Restore-Atlas.ps1 after cloning.
+/game/data/buildings.bin
+/game/data/network.bin
+
+# Private development settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+export_credentials.cfg
+Thumbs.db
+.DS_Store

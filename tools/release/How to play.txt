@@ -1,0 +1,199 @@
+AFRICA BY RAIL
+Windows player guide
+
+YOUR FIRST FREIGHT RUN
+
+1. Double-click Africa by Rail on the desktop. Choose Start a campaign,
+   or New campaign if a saved game exists. Choose a headquarters by town
+   or country. Keep Nairobi selected to try the example below.
+
+2. Select Begin in Nairobi. The campaign opens paused in January 2020.
+   Check Manage line to see the traffic and margin on the Voi line.
+   Press Space and choose Follow in 3D to watch the train. Drag to orbit
+   the camera, scroll to zoom and press Esc to return to the atlas.
+   Press V in 3D to switch between a side view and a bird's-eye view.
+   Press V on the map to toggle NASA's offline satellite layer.
+
+3. Try Contracts. Look for a shipment to a local buyer, such as cement.
+   Check the tonnes, date, deposit and penalty before signing. You have
+   90 days. An onward shipment only counts once the buyer receives it.
+   Check the manifest to see which connecting carrier has your cargo.
+
+4. Open Markets. Compare surpluses and shortages, then choose Build.
+   Select Rail, click an origin, add bends on open ground and click another
+   town. Inspect the terrain estimate, cost and construction time before
+   committing. Use the From and To controls to search distant markets.
+   Allow time for construction and the next monthly round of orders.
+
+5. Check Finance and Goals. Save before a large expansion. Leave cash for
+   upkeep, disruptions and debt payments. A new line can compete with
+   your own routes. Watch how much freight actually books onto it.
+
+EXPLORE THE HISTORICAL NETWORK
+
+Press H or click 2020 map. This separates physical infrastructure from
+the freight services in your campaign. Zoom in to see local roads,
+sidings, crossings and settlement names. The yellow lines are railway
+tracks. Major roads use pale lines. Click a line or an unoccupied site
+to inspect it. Use F and All places to find mapped towns, villages or
+stations, then explore a district or plan a new trading post.
+
+Press D or choose 3D district. Drag to rotate, scroll to zoom, use the
+arrow keys to travel across the neighbourhood, and use the middle mouse
+button to reset. V switches to a vertical camera. Esc returns to the map.
+The historical display keeps the 2020 footprint. In the campaign, opening
+a district also shows new projects and estimates additional development
+near growing market centres.
+
+Press H again to return to the freight network. A service may use a
+local transfer between a market centre and a mapped line. Zoom in to see
+the dashed access legs. The train stops at the mapped railhead. The service
+price and schedule include access to the market. Select a line
+to check its source. New campaigns use the updated historical routes.
+Existing saves keep their earlier service alignments and booked cargo.
+
+PLAN A ROUTE
+
+T cycles through elevation, land cover, estimated works cost and geography.
+The pointer gives local slope and elevation. Layers also gives access to
+these views. The works map shows approximate difficulty. Your final quote
+depends on how you approach a slope and how many crossings you need.
+
+Select two inland markets under Build. For a new rail or road service
+choose Compare routes. Inspect your own alignment and, when available,
+an alternative that follows the mapped 2020 infrastructure. An existing
+right of way can reduce the cost of linear works. The company still has
+to pay for access, repairs and terminal equipment. The route finder can
+also suggest a lower-cost detour based on relief and water. Pipelines
+use the terrain option too. If a long search finds no route, try shorter
+stages through intermediate markets or draw the bends yourself.
+
+Compare costs and opening times. Use this alignment returns you to the
+map. Commission starts construction after you confirm the price.
+
+CONTROL A RAILWAY
+
+Select a rail service and press S or click Signals. A and B follow the
+order of the names at the top of the panel. Select a numbered block on
+the map or in the panel to check traffic in both directions.
+
+  Green     The path is clear.
+  Yellow    Expect a restricted block ahead.
+  Red       Stop and wait for authority to enter.
+
+Hold a block on your railway to prevent new entries. A train already
+admitted clears first. Later trains wait at the preceding siding and
+incur detention costs. Through shipments and contracts may be delayed.
+Release the block to rebook waiting trains into available slots. A signal
+upgrade improves future headways and capacity at an extra monthly cost.
+
+The slow clock gives six game minutes per real second at speed 1 while
+dispatching or following a train. Space pauses the clock. Follow in 3D
+shows a representative scene, a signal and a live route position inset.
+Select 3D district in the inset for the geographic area around the load.
+The operating timetable uses representative freight trains, single-track
+blocks and passing points. The archive shows mapped features separately.
+
+SHAPE YOUR RAILWAY
+
+1. Press B and choose Rail. Select two different terminals on the map
+   or use From and To. For a new site choose New station first.
+2. Choose Shape route. Click on the map to add a bend. Drag its handle
+   to move it. Drag open ground to pan and use the wheel to zoom.
+3. Select Angular for a sharp vertex or Tight, Round or Wide for a curve.
+   Select all applies the next curve choice to every bend. The new length,
+   ground profile, estimated cost and construction time update as you edit.
+4. Delete or right-click a handle to remove it. Ctrl+Z undoes changes and
+   Ctrl+Y redoes them. Straighten clears all bends. Escape cancels edits.
+5. Apply shape returns you to the quote. Commission and confirm to pay.
+   Editing a mapped route can remove its right-of-way discount.
+
+To change an open railway you already own, select it and choose Reshape
+track. Release any signal holds first. Edit the bends and select Review
+works. Existing bookings clear the old railway. New bookings pause while
+the line is being rebuilt. You retain your fleet and improvements.
+Imported routes can contain thousands of points. The editor simplifies
+these to a smaller set of handles when changing the route. Inspect the
+entire proposed track before accepting. The historical map stays intact.
+
+UPGRADE FACILITIES
+
+Select a town or port, then Facilities. Build adds a missing facility.
+Upgrade expands an open one up to level 5. Check the price and benefit
+before confirming. Press Space to let the construction days pass.
+Rail construction includes any required station. Its opening date appears
+on the Facilities tab. Upgrade line improves the service itself.
+
+Stations improve rail handling. Ports and airports raise cargo throughput.
+Warehouses add capacity and protect stock. Factories process more goods
+when inputs are available. A level 3 port with a level 2 warehouse can
+handle same-day transfers. New terms apply to subsequent bookings.
+
+CONNECT A SEAPORT
+
+Press P or choose Build and New port. Zoom in and click the shoreline
+away from an existing market. The planner can snap to nearby land.
+Check the country and coordinates, name the port and confirm the price.
+For an existing coastal town, use Facilities and Build beside Port.
+
+Select Connect port to return to the connection panel at any time.
+Choose Sea, then African ports or Overseas. Select a destination, inspect
+the proposed course and commission it. To route via specific waters,
+choose Edit course, click offshore waypoints and select the destination
+again. Auto course removes those stops. The planner considers the mapped
+coast, port approaches and Suez Canal. It does not model local depths or
+vessel draught.
+
+Return to the port and choose Rail or Road. My network lists your existing
+hubs. Review the connection and commission it separately. Pipe is also
+available for bulk liquids. Routes cost money and take time to open.
+Check Services for the opening date. Review the manifest after the next
+monthly auction to see which shipments transfer through the port.
+
+BUILDING A NETWORK
+
+Orders are matched according to the delivered cost of goods. Connecting
+carriers can use several modes. You collect freight fees on your legs.
+Check Policy for disruptions, insurance and trade agreements. Compare two
+campaigns with the same seed and different AfCFTA settings to see the
+effects of trade rules.
+
+KEYS ON THE MAP
+
+Space     Play or pause               1 to 5    Time speed
+Drag      Move around                 Wheel     Zoom or scroll lists
+Home      Headquarters                F         Find a place
+B         Build                       M         Markets
+P         New seaport
+H         Historical network          T         Terrain and land cover
+D         Explore district            S         Railway signals
+V         Satellite or overhead       Esc       Back
+Tab       Network                     F1        Field guide
+F5        Quick save                  F9        Load quick save
+F11       Full screen
+
+SAVES AND INSTALLATION
+
+The game runs offline. Keep the executable, .pck file and runtime folder
+together. The desktop shortcut opens the installation on drive E.
+Autosaves, quick saves, manual campaigns, backups and preferences stay in
+E:\Africa_Railroad_Tycoon\play\Saves
+Autosave can be changed in settings. Use separate slots for campaigns
+you want to compare. Keep the Saves folder when updating the game.
+
+UNDERSTANDING THE MODEL
+
+The campaign covers January 2020 to January 2220. It represents 252 African
+markets and 14 overseas gateways. The economy uses estimates and selected
+infrastructure around 2020. A market can represent a whole district. The
+world beyond Africa trades through gateways. Local 3D scenes illustrate
+the selected service. Use the atlas and manifest for actual freight flows.
+The satellite layer uses NASA's July 2004 Blue Marble global composite.
+It stays fixed as the simulation advances.
+
+Future politics, prices and development are scenarios. Real-world routes,
+terminal availability, terrain, tariffs and throughput are simplified.
+See data\NETWORK.txt for archive coverage and data licences,
+data\CORRIDORS.txt for the individual matched and estimated services,
+data\GROUND.txt for terrain assumptions and data\CREDITS.txt for
+additional sources. The licenses folder contains engine and runtime notices.

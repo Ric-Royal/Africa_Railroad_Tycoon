@@ -1,0 +1,460 @@
+Africa by Rail | Africa | 128/128 rail, 307/307 road corridors traced
+
+Map data © OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Historical Geofabrik network extract, 1 January 2020. See CREDITS.txt.
+
+These modelled freight corridors may differ from actual operating services.
+The offline router follows mapped vertices. It prefers main lines and major
+roads. A road path respects tagged one-way arcs in the listed direction.
+Both directions of a service share that display geometry. Turn restrictions,
+gauge compatibility, current access and operating permissions are unverified.
+Terminal A and B give straight-line distances from each market centre to
+the nearest selected line access in km. These represent local transfers.
+No track is implied by these transfers. Kindia has a longer feeder leg.
+Detours are mapped options, not evidence of historical freight rights.
+Gaps, if listed, are short inferred connectors between aligned dead ends.
+Corridor km includes both transfers before simplification at 80 m tolerance.
+Rows marked original keep the original scenario geometry from world.json.
+
+network.bin SHA256 1d3caad8d9bdf1178e750c2825177bfe5b383fde7e2bf7a9a1c9fb94bab8cb48
+world.json SHA256 81e27750fe34c8a28208006c724407382a220c75e17557d0df583697df4548cb
+corridors.bin SHA256 4c4eb83e7b0c141b014dc79431abecf37fc1d9e2a6b0d8a3096ca6d96be75a99
+
+ID	Mode	From A	To B	Geometry	A km	B km	Corridor km	Notes
+0	Rail	Mombasa	Voi	traced	3.053	1.697	153.15	
+1	Rail	Voi	Nairobi	traced	1.487	9.240	334.42	
+2	Rail	Nairobi	Naivasha	traced	0.618	0.290	112.08	narrow-gauge tags
+3	Rail	Nairobi	Nakuru	traced	0.618	0.743	182.57	narrow-gauge tags
+4	Rail	Nakuru	Eldoret	traced	0.903	0.978	203.73	narrow-gauge tags
+5	Rail	Eldoret	Malaba	traced	0.979	0.103	169.61	narrow-gauge tags
+6	Rail	Malaba	Jinja	traced	0.103	0.761	165.99	narrow-gauge tags
+7	Rail	Jinja	Kampala	traced	0.927	1.308	88.00	narrow-gauge tags
+8	Rail	Dar es Salaam	Morogoro	traced	0.652	0.284	203.21	narrow-gauge tags
+9	Rail	Morogoro	Dodoma	traced	0.300	1.389	264.43	narrow-gauge tags
+10	Rail	Dodoma	Tabora	traced	1.720	0.989	388.54	mixed gauge tags
+11	Rail	Tabora	Kigoma	traced	0.999	0.326	404.38	narrow-gauge tags
+12	Rail	Tabora	Mwanza	traced	0.989	0.297	383.65	narrow-gauge tags
+13	Rail	Dar es Salaam	Mbeya	traced	4.279	4.807	851.89	narrow-gauge tags
+14	Rail	Mbeya	Nakonde	traced	4.504	2.566	129.40	narrow-gauge tags
+15	Rail	Nakonde	Kapiri Mposhi	traced	2.561	0.383	890.93	narrow-gauge tags
+16	Rail	Tanga	Moshi	traced	1.828	0.666	355.30	narrow-gauge tags
+17	Rail	Moshi	Arusha	traced	0.666	1.537	86.54	narrow-gauge tags
+18	Rail	Addis Ababa	Dire Dawa	traced	12.901	8.096	467.85	
+19	Rail	Dire Dawa	Djibouti	traced	8.134	3.132	297.63	
+20	Rail	Port Sudan	Atbara	traced	1.433	1.073	481.71	narrow-gauge tags
+21	Rail	Atbara	Khartoum	traced	1.071	1.810	314.75	narrow-gauge tags
+22	Rail	Khartoum	Wad Madani	traced	1.803	1.460	191.20	narrow-gauge tags
+23	Rail	Khartoum	El Obeid	traced	1.803	7.739	706.10	narrow-gauge tags
+24	Rail	Kinshasa	Matadi	traced	4.001	0.697	368.66	mixed gauge tags
+25	Rail	Lubumbashi	Kolwezi	traced	1.201	1.515	331.92	narrow-gauge tags
+26	Rail	Kolwezi	Kamina	traced	1.515	0.856	460.29	narrow-gauge tags
+27	Rail	Kamina	Kananga	traced	0.862	0.310	555.76	narrow-gauge tags
+28	Rail	Kananga	Ilebo	traced	0.290	1.371	419.00	narrow-gauge tags
+29	Rail	Kamina	Kalemie	traced	0.908	0.953	720.56	narrow-gauge tags
+30	Rail	Lubumbashi	Ndola	traced	1.093	1.705	274.28	narrow-gauge tags
+31	Rail	Ndola	Kapiri Mposhi	traced	1.481	0.383	124.17	narrow-gauge tags
+32	Rail	Kapiri Mposhi	Lusaka	traced	0.378	0.642	183.70	narrow-gauge tags
+33	Rail	Lusaka	Livingstone	traced	0.648	0.098	464.96	narrow-gauge tags
+34	Rail	Livingstone	Hwange	traced	0.109	1.533	145.13	narrow-gauge tags
+35	Rail	Hwange	Bulawayo	traced	1.526	0.601	343.85	narrow-gauge tags
+36	Rail	Ndola	Kitwe	traced	1.699	1.399	67.17	narrow-gauge tags
+37	Rail	Brazzaville	Pointe-Noire	traced	0.825	2.669	507.54	narrow-gauge tags
+38	Rail	Libreville	Franceville	traced	0.072	1.332	653.21	
+39	Rail	Douala	Yaoundé	traced	0.323	0.632	264.94	narrow-gauge tags
+40	Rail	Yaoundé	Ngaoundéré	traced	0.637	2.145	620.89	mixed gauge tags
+41	Rail	Lilongwe	Blantyre	traced	6.978	0.216	374.63	narrow-gauge tags
+42	Rail	Blantyre	Nampula	traced	0.216	0.733	608.72	gap 31m at 36.99673,-14.82469, narrow-gauge tags
+43	Rail	Nampula	Nacala	traced	0.706	0.390	193.31	narrow-gauge tags
+44	Rail	Tete	Nampula	traced	21.584	0.733	741.48	gap 31m at 36.99673,-14.82469, narrow-gauge tags
+45	Rail	Tete	Beira	traced	15.081	0.614	592.66	narrow-gauge tags
+46	Rail	Beira	Mutare	traced	0.614	1.273	329.43	narrow-gauge tags
+47	Rail	Mutare	Harare	traced	1.301	7.380	267.26	narrow-gauge tags
+48	Rail	Harare	Bulawayo	traced	0.620	0.601	476.46	narrow-gauge tags
+49	Rail	Maputo	Harare	traced	1.067	0.620	1249.63	narrow-gauge tags
+50	Rail	Luanda	Malanje	traced	0.962	0.348	422.93	narrow-gauge tags
+51	Rail	Lobito	Huambo	traced	1.187	0.942	373.95	narrow-gauge tags
+52	Rail	Huambo	Luena	traced	0.944	0.432	607.38	narrow-gauge tags
+53	Rail	Luena	Kolwezi	traced	0.430	1.519	742.35	narrow-gauge tags
+54	Rail	Moçâmedes	Lubango	traced	0.450	1.983	241.91	narrow-gauge tags
+55	Rail	Walvis Bay	Windhoek	traced	0.451	0.400	421.28	narrow-gauge tags
+56	Rail	Windhoek	Keetmanshoop	traced	0.085	0.157	508.79	narrow-gauge tags
+57	Rail	Keetmanshoop	Upington	traced	0.157	0.822	497.62	narrow-gauge tags
+58	Rail	Keetmanshoop	Lüderitz	traced	0.157	0.437	361.97	narrow-gauge tags
+59	Rail	Windhoek	Tsumeb	traced	0.400	1.508	605.46	narrow-gauge tags
+60	Rail	Tsumeb	Oshikango	traced	1.508	1.141	311.09	narrow-gauge tags
+61	Rail	Tsumeb	Grootfontein	traced	0.725	0.290	156.71	yard 0.94km, narrow-gauge tags, long detour 2.89 times direct distance
+62	Rail	Bulawayo	Francistown	traced	0.601	0.020	199.00	narrow-gauge tags
+63	Rail	Francistown	Palapye	traced	0.027	0.378	162.77	mixed gauge tags
+64	Rail	Palapye	Gaborone	traced	0.378	0.231	277.11	narrow-gauge tags
+65	Rail	Gaborone	Johannesburg	traced	0.231	0.300	453.90	narrow-gauge tags
+66	Rail	Bulawayo	Beitbridge	traced	0.601	0.375	359.37	narrow-gauge tags
+67	Rail	Beitbridge	Polokwane	traced	0.375	2.533	292.97	narrow-gauge tags
+68	Rail	Polokwane	Pretoria	traced	2.470	0.927	288.77	narrow-gauge tags
+69	Rail	Pretoria	Johannesburg	traced	0.967	0.964	58.20	
+70	Rail	Maputo	Mbombela	traced	1.067	0.548	202.33	narrow-gauge tags
+71	Rail	Mbombela	Emalahleni	traced	0.544	2.429	240.50	narrow-gauge tags
+72	Rail	Emalahleni	Pretoria	traced	2.476	0.907	118.89	narrow-gauge tags
+73	Rail	Mbombela	Manzini	traced	0.548	7.478	325.10	mixed gauge tags, long detour 2.66 times direct distance
+74	Rail	Manzini	Richards Bay	traced	7.478	2.347	366.56	narrow-gauge tags
+75	Rail	Richards Bay	Durban	traced	2.347	1.974	209.19	narrow-gauge tags
+76	Rail	Durban	Johannesburg	traced	2.050	0.299	723.86	narrow-gauge tags
+77	Rail	Johannesburg	Bloemfontein	traced	0.300	2.165	409.98	narrow-gauge tags
+78	Rail	Bloemfontein	Port Elizabeth	traced	2.043	1.584	706.60	narrow-gauge tags
+79	Rail	Manzini	Maputo	traced	7.478	1.067	222.74	narrow-gauge tags
+80	Rail	Emalahleni	Richards Bay	traced	2.429	2.347	813.17	narrow-gauge tags
+81	Rail	Johannesburg	Emalahleni	traced	0.299	2.476	195.14	narrow-gauge tags
+82	Rail	Bloemfontein	Maseru	traced	2.043	1.266	142.47	narrow-gauge tags
+83	Rail	Bloemfontein	East London	traced	2.043	0.214	620.03	narrow-gauge tags
+84	Rail	Johannesburg	Kimberley	traced	0.300	0.927	483.32	narrow-gauge tags
+85	Rail	Kimberley	Cape Town	traced	0.930	2.044	1030.18	narrow-gauge tags
+86	Rail	Kimberley	Sishen	traced	0.927	2.982	279.42	narrow-gauge tags
+87	Rail	Sishen	Saldanha Bay	traced	2.982	2.875	877.01	narrow-gauge tags
+88	Rail	Kimberley	Upington	traced	0.930	0.819	645.62	narrow-gauge tags
+89	Rail	Cape Town	Saldanha Bay	traced	2.044	3.377	210.35	narrow-gauge tags
+90	Rail	Toamasina	Antananarivo	traced	0.417	0.632	370.25	mixed gauge tags
+91	Rail	Fianarantsoa	Manakara	traced	0.072	0.815	164.90	narrow-gauge tags
+92	Rail	Lagos	Ibadan	traced	1.581	3.722	200.89	mixed gauge tags
+93	Rail	Ibadan	Minna	traced	4.723	0.356	551.06	narrow-gauge tags
+94	Rail	Minna	Kaduna	traced	0.352	1.561	163.72	narrow-gauge tags
+95	Rail	Kaduna	Kano	traced	1.566	1.808	221.46	narrow-gauge tags
+96	Rail	Abuja	Kaduna	traced	15.353	9.895	208.05	
+97	Rail	Abidjan	Bouaké	traced	2.337	0.441	327.26	narrow-gauge tags
+98	Rail	Bouaké	Bobo-Dioulasso	traced	0.445	0.773	485.78	narrow-gauge tags
+99	Rail	Bobo-Dioulasso	Ouagadougou	traced	1.429	0.582	347.65	narrow-gauge tags
+100	Rail	Takoradi	Tarkwa	traced	0.555	2.720	62.64	mixed gauge tags
+101	Rail	Dakar	Thiès	traced	1.225	0.809	68.40	mixed gauge tags
+102	Rail	Conakry	Kindia	traced	1.169	31.926	131.69	yard 1.01km, railhead transfer, 31.9km estimated local access, no through track assumed
+103	Rail	Buchanan	Yekepa	traced	1.768	17.835	265.46	
+104	Rail	Nouadhibou	Zouérat	traced	3.330	3.012	643.53	
+105	Rail	Marrakesh	Casablanca	traced	0.733	2.847	250.33	
+106	Rail	Casablanca	Rabat	traced	1.818	0.302	88.59	
+107	Rail	Rabat	Tangier	traced	0.286	2.653	237.10	
+108	Rail	Rabat	Fes	traced	0.286	0.589	233.90	
+109	Rail	Fes	Oujda	traced	0.581	1.314	354.12	
+110	Rail	Khouribga	Casablanca	traced	0.393	2.847	141.97	
+111	Rail	Casablanca	Jorf Lasfar	traced	2.847	1.461	134.69	
+112	Rail	Khouribga	Jorf Lasfar	traced	0.393	1.461	218.12	
+113	Rail	Oran	Algiers	traced	1.281	0.783	423.30	
+114	Rail	Algiers	Constantine	traced	0.783	0.609	460.80	
+115	Rail	Constantine	Annaba	traced	6.138	1.112	169.11	
+116	Rail	Constantine	Skikda	traced	6.138	1.146	87.85	
+117	Rail	Tunis	Sfax	traced	4.553	0.129	264.73	narrow-gauge tags
+118	Rail	Sfax	Gabes	traced	0.144	0.006	144.77	mixed gauge tags
+119	Rail	Gafsa	Sfax	traced	4.497	0.144	209.56	narrow-gauge tags
+120	Rail	Cairo	Alexandria	traced	1.475	2.465	213.60	
+121	Rail	Alexandria	Marsa Matruh	traced	2.508	0.284	293.37	
+122	Rail	Alexandria	Port Said	traced	2.465	0.770	338.72	
+123	Rail	Port Said	Suez	traced	0.770	4.811	174.95	
+124	Rail	Suez	Cairo	traced	4.811	1.471	244.16	
+125	Rail	Cairo	Asyut	traced	1.469	0.659	377.12	
+126	Rail	Asyut	Luxor	traced	0.623	0.587	297.20	
+127	Rail	Luxor	Aswan	traced	0.594	0.604	210.34	
+128	Road	Mombasa	Voi	traced	0.460	0.442	159.10	
+129	Road	Voi	Nairobi	traced	0.433	0.153	329.19	
+130	Road	Nairobi	Naivasha	traced	0.183	0.349	89.61	
+131	Road	Naivasha	Nakuru	traced	0.336	0.686	69.55	
+132	Road	Nakuru	Eldoret	traced	0.688	0.725	154.20	
+133	Road	Eldoret	Malaba	traced	0.532	0.161	128.25	
+134	Road	Malaba	Jinja	traced	0.160	1.703	140.07	
+135	Road	Jinja	Kampala	traced	1.044	0.390	79.35	
+136	Road	Kampala	Mbarara	traced	0.315	0.764	268.53	
+137	Road	Mbarara	Kigali	traced	0.713	0.049	239.47	
+138	Road	Kigali	Rubavu	traced	0.066	0.213	153.23	
+139	Road	Rubavu	Goma	traced	0.206	0.095	5.28	
+140	Road	Goma	Bukavu	traced	0.096	0.275	196.10	tertiary 0.61km, unpaved, long detour 1.96 times direct distance
+141	Road	Bukavu	Bujumbura	traced	0.358	0.183	135.02	unpaved
+142	Road	Bujumbura	Gitega	traced	0.170	0.322	99.88	
+143	Road	Gitega	Kigali	traced	0.321	0.065	258.00	
+144	Road	Nakuru	Kisumu	traced	0.688	0.092	189.35	
+145	Road	Kisumu	Malaba	traced	0.092	0.161	133.20	
+146	Road	Nairobi	Garissa	traced	0.092	0.837	367.59	
+147	Road	Nairobi	Arusha	traced	0.129	0.410	271.88	
+148	Road	Arusha	Moshi	traced	0.406	0.275	79.34	
+149	Road	Moshi	Tanga	traced	0.275	1.471	360.36	unpaved
+150	Road	Tanga	Dar es Salaam	traced	1.484	0.021	341.07	
+151	Road	Dar es Salaam	Morogoro	traced	0.021	0.455	195.18	
+152	Road	Morogoro	Dodoma	traced	0.455	0.324	262.26	
+153	Road	Dodoma	Tabora	traced	0.323	0.157	384.94	unpaved
+154	Road	Tabora	Kigoma	traced	0.157	0.134	421.34	unpaved
+155	Road	Kisumu	Mwanza	traced	0.092	0.070	482.27	
+156	Road	Mwanza	Tabora	traced	0.069	0.157	342.98	unpaved
+157	Road	Mwanza	Kigali	traced	6.854	0.065	499.70	tertiary 22.55km, unpaved
+158	Road	Mwanza	Mbarara	traced	6.854	0.416	590.90	tertiary 17.24km, unpaved, long detour 1.80 times direct distance
+159	Road	Arusha	Dodoma	traced	0.410	0.315	422.60	unpaved
+160	Road	Dodoma	Mbeya	traced	0.323	0.079	593.41	
+161	Road	Mbeya	Nakonde	traced	0.079	2.700	107.24	
+162	Road	Nakonde	Kapiri Mposhi	traced	0.458	0.236	817.03	
+163	Road	Morogoro	Mbeya	traced	0.455	0.079	634.20	
+164	Road	Dodoma	Mwanza	traced	0.323	0.070	683.78	unpaved
+165	Road	Kigoma	Bujumbura	traced	0.134	0.170	229.61	
+166	Road	Kigoma	Mbeya	traced	0.134	0.079	869.11	unpaved
+167	Road	Kampala	Gulu	traced	0.295	0.212	332.90	
+168	Road	Gulu	Juba	traced	0.210	0.068	303.70	unpaved
+169	Road	Juba	Bentiu	traced	0.064	2.343	727.15	unpaved
+170	Road	Gulu	Eldoret	traced	0.212	0.525	510.98	unpaved
+171	Road	Nairobi	Hawassa	traced	0.092	0.566	1277.99	unpaved
+172	Road	Hawassa	Addis Ababa	traced	0.567	0.113	271.91	unpaved
+173	Road	Addis Ababa	Dire Dawa	traced	0.122	0.069	451.54	unpaved
+174	Road	Dire Dawa	Djibouti	traced	0.066	0.995	322.38	
+175	Road	Addis Ababa	Mekelle	traced	0.122	1.203	768.79	
+176	Road	Mekelle	Gondar	traced	0.283	0.035	589.76	tertiary 6.82km, unpaved, long detour 2.48 times direct distance
+177	Road	Gondar	Khartoum	traced	0.210	0.115	763.15	
+178	Road	Addis Ababa	Gondar	traced	0.112	0.210	726.71	
+179	Road	Addis Ababa	Gambela	traced	0.112	0.837	728.59	unpaved
+180	Road	Gambela	Juba	traced	0.420	0.068	1141.74	tertiary 196.57km, unpaved, long detour 2.27 times direct distance
+181	Road	Mekelle	Djibouti	traced	1.192	0.995	709.52	
+182	Road	Asmara	Massawa	traced	0.145	0.330	113.20	
+183	Road	Asmara	Port Sudan	traced	0.041	0.204	710.72	tertiary 336.75km, unpaved
+184	Road	Mogadishu	Kismayo	traced	0.381	0.803	480.75	unpaved
+185	Road	Mogadishu	Bosaso	traced	0.387	0.788	1362.82	unpaved
+186	Road	Bosaso	Hargeisa	traced	0.367	0.152	1068.70	tertiary 4.39km, unpaved, long detour 1.81 times direct distance
+187	Road	Hargeisa	Berbera	traced	0.152	2.508	159.69	
+188	Road	Hargeisa	Djibouti	traced	0.152	0.995	413.37	unpaved
+189	Road	Hargeisa	Dire Dawa	traced	0.152	0.069	309.93	unpaved
+190	Road	Khartoum	Atbara	traced	0.118	0.575	322.47	
+191	Road	Atbara	Port Sudan	traced	0.575	0.204	491.62	
+192	Road	Atbara	Aswan	traced	0.575	0.082	1170.99	unpaved
+193	Road	Khartoum	Wad Madani	traced	0.104	0.481	188.37	
+194	Road	Wad Madani	Gondar	traced	0.490	0.210	586.12	
+195	Road	Khartoum	El Obeid	traced	0.118	0.098	414.46	
+196	Road	El Obeid	Nyala	traced	0.130	0.704	818.06	unpaved
+197	Road	Nyala	Abéché	traced	0.702	0.100	564.53	unpaved
+198	Road	Abéché	N'Djamena	traced	0.092	0.170	746.32	unpaved
+199	Road	El Obeid	Bentiu	traced	0.115	2.562	517.39	unpaved
+200	Road	Matadi	Kinshasa	traced	0.644	0.399	347.94	
+201	Road	Kolwezi	Lubumbashi	traced	0.030	0.272	301.95	tertiary 7.46km
+202	Road	Lubumbashi	Ndola	traced	0.392	0.167	248.73	
+203	Road	Ndola	Kitwe	traced	0.167	0.023	61.31	
+204	Road	Lubumbashi	Kamina	traced	0.392	0.874	577.34	unpaved
+205	Road	Kananga	Mbuji-Mayi	traced	0.329	1.902	176.54	unpaved
+206	Road	Mbuji-Mayi	Kamina	traced	1.898	0.876	464.14	
+207	Road	Goma	Kisangani	traced	0.096	0.092	682.88	unpaved
+208	Road	Bukavu	Kalemie	traced	0.358	1.346	513.06	unpaved
+209	Road	Pointe-Noire	Brazzaville	traced	1.748	0.370	516.80	unpaved
+210	Road	Cabinda	Pointe-Noire	traced	0.550	1.802	139.79	unpaved
+211	Road	Matadi	Cabinda	traced	0.614	0.550	253.77	
+212	Road	Libreville	Franceville	traced	0.050	0.113	761.27	unpaved
+213	Road	Libreville	Bata	traced	0.050	0.330	779.04	tertiary 0.06km, unpaved, long detour 4.40 times direct distance, inland alternative, border access unverified
+214	Road	Bata	Kribi	traced	0.330	0.007	528.47	tertiary 42.68km, unpaved, long detour 5.48 times direct distance, inland alternative, border access unverified
+215	Road	Kribi	Douala	traced	0.007	0.247	207.67	
+216	Road	Douala	Yaoundé	traced	0.247	0.138	245.81	
+217	Road	Yaoundé	Ngaoundéré	traced	0.097	0.303	829.32	tertiary 0.87km, unpaved, long detour 1.85 times direct distance
+218	Road	Ngaoundéré	Garoua	traced	0.663	0.157	276.79	
+219	Road	Garoua	N'Djamena	traced	0.157	0.180	482.99	
+220	Road	N'Djamena	Moundou	traced	0.169	0.291	474.57	
+221	Road	Moundou	Doba	traced	0.295	1.047	107.03	
+222	Road	Yaoundé	Libreville	traced	0.097	0.039	906.04	tertiary 1.68km, unpaved, long detour 1.98 times direct distance
+223	Road	Yaoundé	Bouar	traced	0.138	1.154	730.93	unpaved
+224	Road	Bouar	Bangui	traced	1.310	0.262	438.56	unpaved
+225	Road	Ngaoundéré	Bouar	traced	0.667	1.154	402.99	unpaved
+226	Road	Moundou	Ngaoundéré	traced	0.295	0.663	399.08	
+227	Road	Kapiri Mposhi	Ndola	traced	0.236	0.167	119.31	
+228	Road	Nakonde	Mzuzu	traced	0.458	0.230	408.59	unpaved
+229	Road	Mzuzu	Lilongwe	traced	0.230	0.384	354.03	
+230	Road	Lilongwe	Blantyre	traced	0.384	0.479	310.87	
+231	Road	Blantyre	Tete	traced	0.485	0.123	215.24	
+232	Road	Tete	Beira	traced	0.124	1.019	584.88	
+233	Road	Chipata	Lilongwe	traced	0.431	0.384	143.71	
+234	Road	Lusaka	Chipata	traced	0.391	0.434	574.06	
+235	Road	Kapiri Mposhi	Lusaka	traced	0.236	0.566	201.66	
+236	Road	Lusaka	Livingstone	traced	0.393	0.459	474.65	
+237	Road	Livingstone	Hwange	traced	0.515	1.469	115.65	
+238	Road	Hwange	Bulawayo	traced	1.470	0.061	337.95	
+239	Road	Bulawayo	Beitbridge	traced	0.061	1.310	323.87	
+240	Road	Beitbridge	Polokwane	traced	1.309	0.892	219.17	
+241	Road	Polokwane	Pretoria	traced	0.892	0.083	260.77	
+242	Road	Pretoria	Johannesburg	traced	0.083	0.710	54.84	
+243	Road	Lusaka	Harare	traced	0.393	0.333	490.79	
+244	Road	Harare	Mutare	traced	0.333	1.523	271.85	
+245	Road	Mutare	Beira	traced	1.292	1.019	299.78	
+246	Road	Harare	Bulawayo	traced	0.355	0.061	441.04	
+247	Road	Harare	Tete	traced	0.282	0.123	378.81	
+248	Road	Harare	Beitbridge	traced	0.333	1.310	582.71	
+249	Road	Tete	Nampula	traced	0.193	0.642	896.41	unpaved
+250	Road	Nampula	Nacala	traced	0.650	0.537	194.42	
+251	Road	Nampula	Pemba	traced	0.650	0.163	405.75	
+252	Road	Beira	Inhambane	traced	0.346	4.156	747.56	tertiary 0.91km
+253	Road	Inhambane	Maputo	traced	0.678	0.764	481.73	
+254	Road	Maputo	Mbombela	traced	0.782	0.195	200.46	
+255	Road	Mbombela	Emalahleni	traced	0.195	0.064	214.52	
+256	Road	Emalahleni	Pretoria	traced	0.064	0.120	110.33	
+257	Road	Emalahleni	Johannesburg	traced	0.064	0.335	136.42	
+258	Road	Maputo	Manzini	traced	0.782	0.352	183.39	
+259	Road	Manzini	Richards Bay	traced	0.352	3.926	340.52	tertiary 24.18km, unpaved
+260	Road	Richards Bay	Durban	traced	3.696	1.505	174.61	tertiary 1.90km
+261	Road	Durban	Johannesburg	traced	1.481	0.335	567.63	
+262	Road	Maputo	Richards Bay	traced	0.752	3.926	380.56	
+263	Road	Manzini	Mbombela	traced	0.352	0.070	202.49	unpaved
+264	Road	Luanda	Malanje	traced	0.917	0.697	385.73	
+265	Road	Malanje	Luena	traced	0.686	0.383	756.66	unpaved
+266	Road	Luanda	Lobito	traced	0.917	1.024	516.28	
+267	Road	Lobito	Lubango	traced	1.024	0.045	391.77	
+268	Road	Lubango	Oshikango	traced	0.048	0.041	430.67	
+269	Road	Oshikango	Tsumeb	traced	0.041	1.052	310.35	
+270	Road	Tsumeb	Windhoek	traced	1.041	0.032	432.02	
+271	Road	Windhoek	Keetmanshoop	traced	0.030	0.089	497.42	
+272	Road	Keetmanshoop	Upington	traced	0.089	0.358	476.74	
+273	Road	Upington	Cape Town	traced	0.358	1.530	829.72	
+274	Road	Lobito	Huambo	traced	1.024	0.056	318.09	unpaved
+275	Road	Huambo	Luena	traced	0.056	0.383	560.22	unpaved
+276	Road	Huambo	Lubango	traced	0.056	0.045	411.16	unpaved
+277	Road	Lubango	Moçâmedes	traced	0.158	0.490	181.88	
+278	Road	Luanda	Matadi	traced	0.912	0.644	502.13	unpaved
+279	Road	Windhoek	Walvis Bay	traced	0.046	2.262	394.57	
+280	Road	Windhoek	Gaborone	traced	0.030	0.056	1101.55	
+281	Road	Keetmanshoop	Lüderitz	traced	0.089	0.483	339.06	
+282	Road	Tsumeb	Grootfontein	traced	1.041	0.331	61.92	
+283	Road	Grootfontein	Maun	traced	0.329	0.306	673.78	unpaved
+284	Road	Maun	Francistown	traced	0.307	0.325	490.00	
+285	Road	Francistown	Palapye	traced	0.203	0.228	169.99	tertiary 5.43km
+286	Road	Palapye	Gaborone	traced	0.228	0.056	275.68	tertiary 5.32km
+287	Road	Gaborone	Johannesburg	traced	0.056	0.335	376.99	
+288	Road	Johannesburg	Kimberley	traced	0.040	0.091	475.72	
+289	Road	Kimberley	Cape Town	traced	0.091	1.530	954.89	
+290	Road	Grootfontein	Livingstone	traced	0.329	0.515	976.13	
+291	Road	Bulawayo	Francistown	traced	0.061	0.203	191.98	
+292	Road	Johannesburg	Bloemfontein	traced	0.040	0.272	393.83	
+293	Road	Bloemfontein	Port Elizabeth	traced	0.271	1.515	667.06	
+294	Road	Port Elizabeth	East London	traced	1.540	0.389	290.53	
+295	Road	East London	Durban	traced	0.571	1.493	652.83	
+296	Road	Bloemfontein	Maseru	traced	0.271	0.343	143.74	
+297	Road	Bloemfontein	Kimberley	traced	0.271	0.091	166.92	
+298	Road	Kimberley	Upington	traced	0.091	0.358	404.28	
+299	Road	Upington	Sishen	traced	0.358	2.148	202.95	tertiary 11.89km
+300	Road	Sishen	Kimberley	traced	2.148	0.091	260.25	tertiary 11.89km
+301	Road	Bloemfontein	East London	traced	0.271	0.571	559.35	
+302	Road	Cape Town	Port Elizabeth	traced	1.481	1.515	754.13	
+303	Road	Cape Town	Saldanha Bay	traced	1.485	2.778	142.52	tertiary 0.86km
+304	Road	Toamasina	Antananarivo	traced	0.123	0.571	353.59	
+305	Road	Antananarivo	Fianarantsoa	traced	0.284	0.003	406.60	
+306	Road	Fianarantsoa	Toliara	traced	0.003	0.658	517.74	
+307	Road	Fianarantsoa	Manakara	traced	0.003	0.116	325.18	local streets 92.04km, unpaved, long detour 2.64 times direct distance
+308	Road	Antananarivo	Mahajanga	traced	0.571	0.621	570.84	
+309	Road	Lagos	Ibadan	traced	0.025	0.089	136.30	
+310	Road	Ibadan	Minna	traced	0.089	0.125	497.51	
+311	Road	Minna	Kaduna	traced	0.143	0.005	213.36	
+312	Road	Kaduna	Kano	traced	0.005	0.289	232.19	
+313	Road	Kano	Maradi	traced	0.299	0.575	260.70	
+314	Road	Maradi	Niamey	traced	0.566	0.240	623.89	unpaved
+315	Road	Abuja	Minna	traced	0.105	0.142	155.46	
+316	Road	Abuja	Kaduna	traced	0.105	0.005	196.46	
+317	Road	Abuja	Jos	traced	0.132	0.056	243.91	unpaved
+318	Road	Jos	Maiduguri	traced	0.056	0.111	572.54	
+319	Road	Abuja	Ajaokuta	traced	0.106	0.392	240.63	unpaved
+320	Road	Ajaokuta	Benin City	traced	0.387	0.461	250.28	unpaved
+321	Road	Benin City	Warri	traced	0.467	0.079	102.43	
+322	Road	Warri	Port Harcourt	traced	0.067	0.124	205.68	
+323	Road	Port Harcourt	Calabar	traced	0.119	0.314	210.71	
+324	Road	Calabar	Douala	traced	0.314	0.244	477.13	unpaved, long detour 2.61 times direct distance
+325	Road	Kano	Maiduguri	traced	0.299	0.111	536.60	
+326	Road	Kano	Zinder	traced	0.299	0.087	242.49	
+327	Road	Zinder	Agadez	traced	0.087	0.784	438.95	
+328	Road	Lagos	Benin City	traced	0.025	0.868	309.13	
+329	Road	Benin City	Enugu	traced	0.467	0.419	244.72	
+330	Road	Enugu	Port Harcourt	traced	0.415	0.124	236.60	
+331	Road	Enugu	Abuja	traced	0.428	0.073	532.00	long detour 1.83 times direct distance
+332	Road	Zinder	Maradi	traced	0.087	0.565	237.04	
+333	Road	Lagos	Cotonou	traced	0.016	0.043	113.18	
+334	Road	Cotonou	Lomé	traced	0.043	1.107	147.43	
+335	Road	Lomé	Tema	traced	1.142	0.759	182.08	
+336	Road	Tema	Accra	traced	0.761	0.442	27.77	
+337	Road	Accra	Takoradi	traced	0.398	1.282	225.16	
+338	Road	Takoradi	Abidjan	traced	1.282	1.641	308.37	
+339	Road	Abidjan	San Pedro	traced	1.596	0.519	343.44	
+340	Road	Cotonou	Parakou	traced	0.043	0.041	416.75	
+341	Road	Parakou	Niamey	traced	0.041	0.240	615.39	unpaved
+342	Road	Niamey	Fada N'Gourma	traced	0.224	0.066	294.85	
+343	Road	Fada N'Gourma	Ouagadougou	traced	0.066	0.097	219.58	
+344	Road	Ouagadougou	Bobo-Dioulasso	traced	0.100	0.191	356.06	
+345	Road	Bobo-Dioulasso	Sikasso	traced	0.190	0.369	178.29	
+346	Road	Sikasso	Bamako	traced	0.372	0.354	371.22	
+347	Road	Bamako	Kayes	traced	0.286	0.226	614.70	
+348	Road	Kayes	Tambacounda	traced	0.217	0.024	280.34	
+349	Road	Tambacounda	Thiès	traced	0.024	0.110	413.18	unpaved
+350	Road	Thiès	Dakar	traced	0.110	1.452	67.81	
+351	Road	Lomé	Kara	traced	1.108	0.065	414.80	
+352	Road	Kara	Fada N'Gourma	traced	0.065	0.066	361.86	unpaved
+353	Road	Accra	Kumasi	traced	0.398	0.194	245.66	
+354	Road	Kumasi	Tamale	traced	0.248	0.653	434.55	
+355	Road	Tamale	Ouagadougou	traced	0.859	0.089	428.85	
+356	Road	Takoradi	Tarkwa	traced	1.282	0.795	89.64	
+357	Road	Tarkwa	Kumasi	traced	0.780	0.225	208.62	
+358	Road	Abidjan	Yamoussoukro	traced	1.596	0.126	243.30	
+359	Road	Yamoussoukro	Bouaké	traced	0.131	0.027	106.38	
+360	Road	Bouaké	Korhogo	traced	0.027	0.264	221.52	
+361	Road	Korhogo	Bobo-Dioulasso	traced	0.246	0.180	283.95	
+362	Road	Korhogo	Sikasso	traced	0.266	0.369	243.27	unpaved
+363	Road	Bamako	Ségou	traced	0.229	0.635	235.26	
+364	Road	Ségou	Gao	traced	0.753	0.038	957.13	
+365	Road	Gao	Niamey	traced	0.038	0.225	440.05	
+366	Road	Bamako	Kankan	traced	0.289	0.226	336.55	unpaved
+367	Road	Kankan	Kindia	traced	0.226	1.316	530.73	
+368	Road	Kindia	Conakry	traced	1.313	0.553	135.12	
+369	Road	Thiès	Saint-Louis	traced	0.110	0.420	197.79	tertiary 11.49km, unpaved
+370	Road	Saint-Louis	Nouakchott	traced	0.447	1.449	263.22	tertiary 64.00km, unpaved
+371	Road	Nouakchott	Nouadhibou	traced	1.449	2.593	497.82	
+372	Road	Nouadhibou	Dakhla	traced	2.593	0.288	439.36	unpaved
+373	Road	Dakhla	Laayoune	traced	0.288	0.208	536.50	
+374	Road	Laayoune	Agadir	traced	0.208	0.631	641.06	
+375	Road	Agadir	Marrakesh	traced	0.624	0.202	246.08	
+376	Road	Marrakesh	Casablanca	traced	0.217	1.635	242.27	
+377	Road	Casablanca	Rabat	traced	1.644	0.039	90.21	
+378	Road	Rabat	Tangier	traced	0.039	0.288	243.80	
+379	Road	Nouakchott	Zouérat	traced	1.449	0.537	759.86	unpaved
+380	Road	Nouakchott	Kayes	traced	1.449	0.217	938.95	tertiary 61.63km, unpaved
+381	Road	Thiès	Banjul	traced	0.110	4.557	252.73	unpaved
+382	Road	Banjul	Ziguinchor	traced	0.518	0.288	149.10	
+383	Road	Ziguinchor	Bissau	traced	0.302	0.844	149.73	unpaved
+384	Road	Bissau	Conakry	traced	0.082	0.139	804.90	tertiary 1.81km, unpaved, long detour 2.43 times direct distance
+385	Road	Conakry	Freetown	traced	0.139	0.735	311.15	tertiary 0.97km, long detour 2.48 times direct distance
+386	Road	Freetown	Bo	traced	0.735	0.715	241.10	
+387	Road	Bo	Monrovia	traced	0.715	0.727	322.14	unpaved
+388	Road	Monrovia	Buchanan	traced	0.724	1.359	150.37	
+389	Road	Monrovia	Yekepa	traced	0.737	0.432	332.39	unpaved
+390	Road	Yekepa	San Pedro	traced	0.307	0.519	563.93	unpaved
+391	Road	Kankan	Yekepa	traced	0.226	0.411	432.67	unpaved
+392	Road	Rabat	Fes	traced	0.039	0.039	203.12	
+393	Road	Fes	Oujda	traced	0.039	0.037	322.46	
+394	Road	Khouribga	Jorf Lasfar	traced	0.175	1.384	223.09	
+395	Road	Jorf Lasfar	Casablanca	traced	1.384	1.635	123.26	
+396	Road	Khouribga	Marrakesh	traced	0.192	0.216	235.86	
+397	Road	Tangier	Fes	traced	0.300	0.039	297.02	
+398	Road	Oran	Algiers	traced	1.151	0.705	413.23	
+399	Road	Algiers	Constantine	traced	0.715	0.280	389.49	
+400	Road	Constantine	Annaba	traced	0.240	0.926	146.37	
+401	Road	Annaba	Tunis	traced	0.925	0.409	304.91	
+402	Road	Tunis	Sfax	traced	0.663	0.479	271.10	
+403	Road	Sfax	Gabes	traced	0.450	0.105	137.38	
+404	Road	Gabes	Tripoli	traced	0.105	1.354	561.66	long detour 1.83 times direct distance
+405	Road	Tripoli	Misrata	traced	1.228	0.966	220.58	
+406	Road	Misrata	Benghazi	traced	0.954	0.578	815.32	long detour 1.79 times direct distance
+407	Road	Benghazi	Tobruk	traced	0.834	0.612	462.17	
+408	Road	Tobruk	Marsa Matruh	traced	0.624	0.150	373.80	
+409	Road	Marsa Matruh	Alexandria	traced	0.160	1.507	281.74	
+410	Road	Alexandria	Cairo	traced	1.572	0.021	214.33	
+411	Road	Cairo	Asyut	traced	0.021	0.025	365.07	
+412	Road	Asyut	Luxor	traced	0.025	0.051	300.66	unpaved
+413	Road	Luxor	Aswan	traced	0.051	0.089	214.58	
+414	Road	Tunis	Gafsa	traced	0.663	0.179	349.67	
+415	Road	Gafsa	Sfax	traced	0.173	0.478	201.36	
+416	Road	Tripoli	Sabha	traced	1.179	0.312	771.38	
+417	Road	Oran	Ghardaia	traced	1.151	0.177	687.71	
+418	Road	Ghardaia	Tamanrasset	traced	0.182	0.065	1332.52	
+419	Road	Tamanrasset	Agadez	traced	0.033	0.791	859.59	unpaved
+420	Road	Algiers	Ghardaia	traced	0.715	0.177	592.81	
+421	Road	Ghardaia	Hassi R'Mel	traced	0.182	0.384	118.23	
+422	Road	Ghardaia	Hassi Messaoud	traced	0.182	0.292	279.17	
+423	Road	Hassi Messaoud	Constantine	traced	0.284	0.223	624.36	
+424	Road	Constantine	Skikda	traced	0.240	0.452	83.87	
+425	Road	Skikda	Annaba	traced	0.452	0.926	101.49	
+426	Road	Alexandria	Port Said	traced	1.572	0.112	262.18	unpaved
+427	Road	Port Said	Suez	traced	0.623	0.580	175.10	
+428	Road	Suez	Cairo	traced	0.593	0.021	141.27	
+429	Road	Cairo	Port Said	traced	0.080	0.112	198.80	
+522	Road	Port Louis	Mahébourg	traced	0.400	0.094	51.95	
+523	Road	Moroni	Mitsamiouli	traced	0.934	0.945	39.12	
+524	Road	Victoria	Anse Royale	traced	0.542	0.131	19.94	
+525	Road	São Tomé	Neves	traced	0.235	0.193	27.92	
+526	Road	Praia	Assomada	traced	0.534	0.675	42.34	

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="GodotSharp" HintPath="$(GodotSharpPath)" />
+    <Compile Include="../../game/Sim/*.cs"/>
+    <Compile Include="../../game/RoutePlanner.cs" />
+    <Compile Include="../../game/TerrainPlanner.cs" />
+    <Compile Include="obj/RoadTiles.cs" />
+  </ItemGroup>
+</Project>

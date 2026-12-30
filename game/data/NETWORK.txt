@@ -1,0 +1,388 @@
+AFRICA BY RAIL
+==============
+January 2020 transport and neighbourhood archive
+
+Map data © OpenStreetMap contributors.
+https://www.openstreetmap.org/copyright
+
+The accompanying network.bin, network_main.bin, places.tsv, signals.tsv,
+buildings.bin, buildings.idx, urban.bin and urban.idx are derived databases
+distributed under the Open Database License (ODbL) 1.0.
+Keep this attribution, licence and access to the data when redistributing.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Geofabrik, Africa historical extract dated 1 January 2020
+https://download.geofabrik.de/africa/
+https://download.geofabrik.de/africa/africa-200101.osm.pbf
+Source SHA-256
+e4b202b619078dae62750f5209f983ad3223da2c9a4721d729cd9f146fd617c3
+
+The source includes 622,566,677 nodes and 72,862,690 ways.
+Latest node edit read from the archive was 01 January 2020, 20:58:12 UTC.
+Latest way edit read from the archive was 01 January 2020, 20:58:12 UTC.
+These are dates of edits to the map. A route may have opened earlier or later.
+
+What appears on the map
+-----------------------
+The historical atlas includes mapped road and railway centrelines. OSM
+coverage varies between cities and countries. The archive can omit roads,
+contain obsolete paths or have gaps at borders. It can also include private,
+seasonal and restricted routes. A mapped route carries no guarantee of
+service, safety, cargo access or physical condition. The simulation defines
+freight services, capacities, operating rights and tariffs separately.
+
+The detailed map has 32,384 occupied tiles, 11,271,322 line parts
+and 187,450,223 vertices. It uses quarter-degree tiles and rounds
+positions within each tile to approximately 0.42 m at the equator. The
+source coordinates may be less accurate. A way crossing a tile boundary
+is cut there. Vertices that round to the same point in sequence are merged.
+Selected ways with a missing referenced point were skipped (0).
+
+The regional map retains main railway lines and motorway, trunk, primary
+and secondary roads, including connecting ramps. Bends are simplified
+at 60 m tolerance while retaining shared nodes in these classes. It has
+18,419 occupied tiles, 432,363 line parts and 1,677,713 vertices.
+
+Roads primarily intended for walking or cycling, proposed or construction
+lines and abandoned rail tags are excluded. Local rail includes light rail,
+tram, subway and monorail. Short rail connections include spurs, crossovers
+and yard tracks. The database records explicit bridge, tunnel, one-way
+and selected unpaved surface tags. Missing tags indicate uncertainty.
+Turn restrictions and service schedules are outside this atlas.
+
+Transport category                     Source ways    Tiled parts
+Main railway                                24,395         28,365
+Yard, siding or local rail                  22,023         22,566
+Motorway or trunk                          100,064        108,589
+Primary                                    118,565        130,251
+Secondary                                  148,979        165,489
+Tertiary                                   246,719        279,111
+Unclassified or road                     1,672,602      1,789,635
+Residential, service or living street    6,880,899      6,962,956
+Track                                    1,703,789      1,784,360
+
+Settlement labels and buildings
+-------------------------------
+There are 244,642 named features. Names use English where mapped
+and the local OSM name otherwise. Settlement points include suburbs.
+Station and halt features can include a point and a separately mapped
+station area. The latter uses the mean of its vertices.
+
+city                                     952
+halt                                     986
+hamlet                                57,655
+station                                3,911
+suburb                                10,950
+town                                   8,142
+village                              162,046
+
+Rail point markers include unnamed features. Named stations or halts
+can also appear in the settlement labels. Mapped signals and crossings
+do not indicate live dispatch conditions.
+
+halt                                   1,164
+level_crossing                        23,731
+signal                                    12
+station                                3,833
+
+There are 54,520,315 building records across 56,659 occupied 0.1-degree
+cells in the Africa extract. 252 of 252 African market centres
+have records within approximately 7 km of their scenario point.
+Each record approximates a mapped closed building outline by
+a box aligned with its longest edge. Very small, large or non-closed
+outlines and relation-only footprints are excluded. Of these records,
+750,453 specify their level count. Where the map lacks detail, the game
+can estimate heights and add scenery. An empty count indicates a gap
+in the sample. It does not establish that a site was uninhabited.
+
+Ordinary or unspecified           51,022,389
+Residential                        3,309,980
+Industrial or agricultural            42,394
+Commercial                            70,198
+Public or civic                       75,354
+
+There are 188,528 land and water polygon parts in the 0.1-degree
+cells of the market centres and up to eight adjacent cells around each.
+Only simple closed ways are included. Features drawn as relations can
+be missing. Where land use overlaps, areas may represent multiple uses.
+This local layer supplements the game's regional land cover map.
+
+Water                                 16,877
+Parks or grass                        39,757
+Woods and scrub                       31,164
+Agricultural                          32,854
+Residential                           53,813
+Industrial or quarry                   7,111
+Commercial                             5,568
+Rail grounds                             221
+Aerodrome or apron                     1,163
+
+Market coverage within approximately 7 km of each scenario point
+----------------------------------------------------------------
+Overlapping circles may count a feature more than once. Rail labels
+include named halts and stations. Place labels cover other localities.
+
+Country	Market	Buildings	Place labels	Rail labels
+Algeria	Algiers	16603	42	18
+Algeria	Annaba	3488	5	2
+Algeria	Constantine	2171	17	4
+Algeria	Ghardaia	127	15	0
+Algeria	Hassi Messaoud	290	2	0
+Algeria	Hassi R'Mel	126	1	0
+Algeria	Oran	2631	46	3
+Algeria	Skikda	1305	6	1
+Algeria	Tamanrasset	2850	1	0
+Angola	Cabinda	37	5	0
+Angola	Huambo	253	20	3
+Angola	Lobito	1192	2	4
+Angola	Luanda	1930	33	5
+Angola	Lubango	596	5	3
+Angola	Luena	16732	1	1
+Angola	Malanje	101	1	1
+Angola	Moçâmedes	290	2	2
+Benin	Cotonou	46652	16	1
+Benin	Parakou	49383	11	1
+Botswana	Francistown	29573	1	1
+Botswana	Gaborone	36579	3	1
+Botswana	Maun	39754	1	0
+Botswana	Palapye	4057	1	0
+Burkina Faso	Bobo-Dioulasso	21035	2	4
+Burkina Faso	Fada N'Gourma	1096	1	0
+Burkina Faso	Ouagadougou	57554	9	1
+Burundi	Bujumbura	38895	42	0
+Burundi	Gitega	998	17	0
+Cabo Verde	Assomada	3738	8	0
+Cabo Verde	Mindelo	4965	49	0
+Cabo Verde	Praia	7010	32	0
+Cameroon	Douala	107426	63	2
+Cameroon	Garoua	69845	7	0
+Cameroon	Kribi	206	4	0
+Cameroon	Ngaoundéré	82330	1	1
+Cameroon	Yaoundé	167847	2	3
+Central African Republic	Bangui	124507	6	0
+Central African Republic	Bouar	11083	6	0
+Chad	Abéché	6620	2	0
+Chad	Doba	813	29	0
+Chad	Moundou	13254	27	0
+Chad	N'Djamena	49433	9	0
+Comoros	Mitsamiouli	382	8	0
+Comoros	Moroni	18365	14	0
+Congo	Brazzaville	129102	13	3
+Congo	Pointe-Noire	140256	39	2
+DR Congo	Bukavu	123050	15	0
+DR Congo	Goma	152861	5	0
+DR Congo	Ilebo	20	1	1
+DR Congo	Kalemie	33889	7	2
+DR Congo	Kamina	398	1	1
+DR Congo	Kananga	908	6	1
+DR Congo	Kinshasa	44140	25	5
+DR Congo	Kisangani	1577	7	2
+DR Congo	Kolwezi	701	8	1
+DR Congo	Lubumbashi	199286	6	1
+DR Congo	Matadi	795	14	3
+DR Congo	Mbandaka	43066	14	0
+DR Congo	Mbuji-Mayi	14242	3	0
+Djibouti	Djibouti	36914	19	2
+Egypt	Alexandria	1368	10	4
+Egypt	Aswan	179	17	2
+Egypt	Asyut	268	13	1
+Egypt	Cairo	2528	65	42
+Egypt	Luxor	2829	11	1
+Egypt	Marsa Matruh	453	2	1
+Egypt	Port Said	3325	7	1
+Egypt	Suez	460	8	1
+Equatorial Guinea	Bata	1942	1	0
+Equatorial Guinea	Malabo	2758	10	0
+Eritrea	Asmara	1878	3	3
+Eritrea	Massawa	2971	1	6
+Eswatini	Manzini	20210	1	0
+Ethiopia	Addis Ababa	5435	69	29
+Ethiopia	Dire Dawa	597	6	1
+Ethiopia	Gambela	48	1	0
+Ethiopia	Gondar	195	3	0
+Ethiopia	Hawassa	63727	4	0
+Ethiopia	Mekelle	10148	2	0
+Gabon	Franceville	1576	15	1
+Gabon	Libreville	589	1	1
+Gabon	Port-Gentil	260	2	0
+Gambia	Banjul	3790	3	0
+Ghana	Accra	52898	51	3
+Ghana	Kumasi	45849	41	0
+Ghana	Takoradi	4812	9	7
+Ghana	Tamale	23958	14	0
+Ghana	Tarkwa	3250	6	1
+Ghana	Tema	1225	15	3
+Guinea	Conakry	4875	6	2
+Guinea	Kankan	23876	10	0
+Guinea	Kindia	4360	10	0
+Guinea-Bissau	Bissau	31254	5	0
+Ivory Coast	Abidjan	12650	25	11
+Ivory Coast	Bouaké	104218	20	3
+Ivory Coast	Korhogo	48570	14	0
+Ivory Coast	San Pedro	22711	4	0
+Ivory Coast	Yamoussoukro	3050	8	0
+Kenya	Eldoret	30	1	2
+Kenya	Garissa	6000	2	0
+Kenya	Kisumu	21434	5	1
+Kenya	Malaba	43	9	1
+Kenya	Mombasa	36539	7	1
+Kenya	Nairobi	44543	28	3
+Kenya	Naivasha	5216	2	1
+Kenya	Nakuru	1752	17	1
+Kenya	Voi	1891	6	3
+Lesotho	Maseru	64243	28	2
+Liberia	Buchanan	915	26	0
+Liberia	Monrovia	51337	53	0
+Liberia	Yekepa	3338	8	0
+Libya	Benghazi	662	12	0
+Libya	Misrata	232	7	0
+Libya	Sabha	2182	16	0
+Libya	Tobruk	1019	2	0
+Libya	Tripoli	2005	13	0
+Madagascar	Antananarivo	54530	222	2
+Madagascar	Fianarantsoa	30803	86	1
+Madagascar	Mahajanga	3965	35	0
+Madagascar	Manakara	681	8	2
+Madagascar	Toamasina	3826	25	2
+Madagascar	Toliara	33819	25	0
+Malawi	Blantyre	119875	2	2
+Malawi	Lilongwe	93195	1	0
+Malawi	Mzuzu	42535	1	0
+Mali	Bamako	134335	26	1
+Mali	Gao	6521	16	0
+Mali	Kayes	41105	27	1
+Mali	Sikasso	22997	2	0
+Mali	Ségou	9133	4	2
+Mauritania	Nouadhibou	456	3	0
+Mauritania	Nouakchott	496	0	0
+Mauritania	Zouérat	1307	2	0
+Mauritius	Mahébourg	524	9	0
+Mauritius	Port Louis	4265	5	3
+Morocco	Agadir	26395	26	0
+Morocco	Casablanca	18563	12	4
+Morocco	Fes	2287	9	2
+Morocco	Jorf Lasfar	6	0	0
+Morocco	Khouribga	78	3	1
+Morocco	Marrakesh	4397	8	1
+Morocco	Oujda	43321	25	3
+Morocco	Rabat	4050	13	6
+Morocco	Tangier	2272	22	2
+Mozambique	Beira	72087	6	0
+Mozambique	Inhambane	9509	3	0
+Mozambique	Maputo	94397	32	1
+Mozambique	Nacala	475	3	1
+Mozambique	Nampula	1356	1	1
+Mozambique	Pemba	46987	0	0
+Mozambique	Tete	62513	3	0
+Namibia	Grootfontein	308	13	1
+Namibia	Keetmanshoop	4124	5	1
+Namibia	Lüderitz	2288	2	2
+Namibia	Oshikango	8961	4	1
+Namibia	Tsumeb	245	1	1
+Namibia	Walvis Bay	6232	5	2
+Namibia	Windhoek	16959	28	2
+Niger	Agadez	2056	5	0
+Niger	Maradi	42632	22	1
+Niger	Niamey	106328	73	1
+Niger	Zinder	12915	17	0
+Nigeria	Abuja	4374	20	3
+Nigeria	Ajaokuta	1810	6	0
+Nigeria	Benin City	22046	20	0
+Nigeria	Calabar	467	5	0
+Nigeria	Enugu	1202	1	1
+Nigeria	Ibadan	2851	20	1
+Nigeria	Jos	2397	17	0
+Nigeria	Kaduna	3603	34	4
+Nigeria	Kano	45874	86	1
+Nigeria	Lagos	16912	31	0
+Nigeria	Maiduguri	64313	28	1
+Nigeria	Minna	37118	7	0
+Nigeria	Port Harcourt	3170	30	1
+Nigeria	Warri	1971	29	0
+Rwanda	Kigali	18354	9	0
+Rwanda	Rubavu	88016	7	0
+Senegal	Dakar	32203	41	4
+Senegal	Saint-Louis	40962	9	1
+Senegal	Tambacounda	339	2	2
+Senegal	Thiès	7272	11	1
+Senegal	Ziguinchor	20717	5	0
+Seychelles	Anse Royale	11620	10	0
+Seychelles	Victoria	18007	17	0
+Sierra Leone	Bo	26946	90	0
+Sierra Leone	Freetown	81771	20	2
+Somalia	Berbera	482	7	0
+Somalia	Bosaso	93	5	0
+Somalia	Hargeisa	544	21	0
+Somalia	Kismayo	13475	3	0
+Somalia	Mogadishu	30444	15	0
+South Africa	Bloemfontein	1364	31	4
+South Africa	Cape Town	6558	37	19
+South Africa	Durban	4304	29	16
+South Africa	East London	1120	48	8
+South Africa	Emalahleni	1032	13	0
+South Africa	Johannesburg	11367	86	28
+South Africa	Kimberley	818	43	5
+South Africa	Mbombela	223	9	1
+South Africa	Polokwane	738	13	0
+South Africa	Port Elizabeth	4356	29	6
+South Africa	Pretoria	5028	47	33
+South Africa	Richards Bay	650	6	0
+South Africa	Saldanha Bay	111	2	1
+South Africa	Sishen	139	1	1
+South Africa	Upington	797	18	2
+South Sudan	Bentiu	23733	7	0
+South Sudan	Juba	210814	2	0
+Sudan	Atbara	28	2	0
+Sudan	El Obeid	499	1	1
+Sudan	Khartoum	26289	25	4
+Sudan	Nyala	280	1	1
+Sudan	Port Sudan	531	1	1
+Sudan	Wad Madani	163	2	1
+São Tomé and Príncipe	Neves	65	30	0
+São Tomé and Príncipe	São Tomé	3404	126	0
+Tanzania	Arusha	39408	18	1
+Tanzania	Dar es Salaam	306824	33	9
+Tanzania	Dodoma	12964	14	1
+Tanzania	Kigoma	11319	19	1
+Tanzania	Mbeya	117621	2	2
+Tanzania	Morogoro	29852	15	1
+Tanzania	Moshi	79612	8	1
+Tanzania	Mwanza	20032	23	2
+Tanzania	Tabora	39138	5	1
+Tanzania	Tanga	649	1	1
+Tanzania	Zanzibar	81646	5	0
+Togo	Kara	6628	4	0
+Togo	Lomé	43934	42	0
+Tunisia	Gabes	9078	11	2
+Tunisia	Gafsa	5129	1	0
+Tunisia	Sfax	19182	14	3
+Tunisia	Tunis	2047	8	15
+Uganda	Gulu	68303	8	1
+Uganda	Jinja	2368	14	1
+Uganda	Kampala	379457	59	1
+Uganda	Mbarara	11327	10	0
+Western Sahara	Dakhla	962	1	0
+Western Sahara	Laayoune	668	1	0
+Zambia	Chipata	24972	1	1
+Zambia	Kapiri Mposhi	11021	1	2
+Zambia	Kitwe	64836	19	1
+Zambia	Livingstone	37287	1	1
+Zambia	Lusaka	154643	44	2
+Zambia	Nakonde	17224	3	2
+Zambia	Ndola	71246	8	1
+Zimbabwe	Beitbridge	7465	2	0
+Zimbabwe	Bulawayo	66378	21	2
+Zimbabwe	Harare	27497	14	1
+Zimbabwe	Hwange	7463	2	1
+Zimbabwe	Mutare	4530	3	1
+
+SHA-256 checksums for the shipped databases
+------------------------------------------
+1d3caad8d9bdf1178e750c2825177bfe5b383fde7e2bf7a9a1c9fb94bab8cb48  network.bin
+b561265a0eb4e831a79bfdf273524d44047273639d996f908e744be64f81b2d0  network_main.bin
+5b92283794c5ead81f4773b4099f6fead91af33dc8e0298c9b886960bda7dd98  places.tsv
+63d415c54360bfa8b0c27e748ea1a65be2220804460928d74f361d1c73109629  signals.tsv
+efd86cb7ebbbaf1a5bc80abceec594c54aa878310fc0005af8756131fd25d5b0  buildings.bin
+ff031212334e7168c4f8fecc54a3b165bb0b97c51ef75185c6e5c5a8cd8843cd  buildings.idx
+bc35ba1207db30f4308bd50b178d55da9765b4812295393cf572c61174336345  urban.bin
+b7cbbad1db6988725dc08cad05d15bdc16d274a289f3855282d78af7f622af50  urban.idx

@@ -1,0 +1,238 @@
+# Consecutive stops along operating corridors and modelled through connections.
+[Rail]
+Mombasa > Voi > Nairobi > Naivasha
+Nairobi > Nakuru > Eldoret > Malaba > Jinja > Kampala
+Dar es Salaam > Morogoro > Dodoma > Tabora > Kigoma
+Tabora > Mwanza
+Dar es Salaam > Mbeya > Nakonde > Kapiri Mposhi
+Tanga > Moshi > Arusha
+Addis Ababa > Dire Dawa > Djibouti
+Port Sudan > Atbara > Khartoum > Wad Madani
+Khartoum > El Obeid
+Kinshasa > Matadi
+Lubumbashi > Kolwezi > Kamina > Kananga > Ilebo
+Kamina > Kalemie
+Lubumbashi > Ndola > Kapiri Mposhi > Lusaka > Livingstone > Hwange > Bulawayo
+Ndola > Kitwe
+Brazzaville > Pointe-Noire
+Libreville > Franceville
+Douala > Yaoundé > Ngaoundéré
+Lilongwe > Blantyre > Nampula > Nacala
+Tete > Nampula
+Tete > Beira > Mutare > Harare > Bulawayo
+Maputo > Harare
+Luanda > Malanje
+Lobito > Huambo > Luena > Kolwezi
+Moçâmedes > Lubango
+Walvis Bay > Windhoek > Keetmanshoop > Upington
+Keetmanshoop > Lüderitz
+Windhoek > Tsumeb > Oshikango
+Tsumeb > Grootfontein
+Bulawayo > Francistown > Palapye > Gaborone > Johannesburg
+Bulawayo > Beitbridge > Polokwane > Pretoria > Johannesburg
+Maputo > Mbombela > Emalahleni > Pretoria
+Mbombela > Manzini > Richards Bay > Durban > Johannesburg > Bloemfontein > Port Elizabeth
+Manzini > Maputo
+Emalahleni > Richards Bay
+Johannesburg > Emalahleni
+Bloemfontein > Maseru
+Bloemfontein > East London
+Johannesburg > Kimberley > Cape Town
+Kimberley > Sishen > Saldanha Bay
+Kimberley > Upington
+Cape Town > Saldanha Bay
+Toamasina > Antananarivo
+Fianarantsoa > Manakara
+Lagos > Ibadan > Minna > Kaduna > Kano
+Abuja > Kaduna
+Abidjan > Bouaké > Bobo-Dioulasso > Ouagadougou
+Takoradi > Tarkwa
+Dakar > Thiès
+Conakry > Kindia
+Buchanan > Yekepa
+Nouadhibou > Zouérat
+Marrakesh > Casablanca > Rabat > Tangier
+Rabat > Fes > Oujda
+Khouribga > Casablanca > Jorf Lasfar
+Khouribga > Jorf Lasfar
+Oran > Algiers > Constantine > Annaba
+Constantine > Skikda
+Tunis > Sfax > Gabes
+Gafsa > Sfax
+Cairo > Alexandria > Marsa Matruh
+Alexandria > Port Said
+Port Said > Suez > Cairo > Asyut > Luxor > Aswan
+[Road]
+Mombasa > Voi > Nairobi > Naivasha > Nakuru > Eldoret > Malaba > Jinja > Kampala > Mbarara > Kigali > Rubavu > Goma > Bukavu > Bujumbura > Gitega > Kigali
+Nakuru > Kisumu > Malaba
+Nairobi > Garissa
+Nairobi > Arusha > Moshi > Tanga > Dar es Salaam > Morogoro > Dodoma > Tabora > Kigoma
+Kisumu > Mwanza > Tabora
+Mwanza > Kigali
+Mwanza > Mbarara
+Arusha > Dodoma > Mbeya > Nakonde > Kapiri Mposhi
+Morogoro > Mbeya
+Dodoma > Mwanza
+Kigoma > Bujumbura
+Kigoma > Mbeya
+Kampala > Gulu > Juba > Bentiu
+Gulu > Eldoret
+Nairobi > Hawassa > Addis Ababa > Dire Dawa > Djibouti
+Addis Ababa > Mekelle > Gondar > Khartoum
+Addis Ababa > Gondar
+Addis Ababa > Gambela > Juba
+Mekelle > Djibouti
+Asmara > Massawa
+Asmara > Port Sudan
+Mogadishu > Kismayo
+Mogadishu > Bosaso > Hargeisa > Berbera
+Hargeisa > Djibouti
+Hargeisa > Dire Dawa
+Khartoum > Atbara > Port Sudan
+Atbara > Aswan
+Khartoum > Wad Madani > Gondar
+Khartoum > El Obeid > Nyala > Abéché > N'Djamena
+El Obeid > Bentiu
+Matadi > Kinshasa
+Kolwezi > Lubumbashi > Ndola > Kitwe
+Lubumbashi > Kamina
+Kananga > Mbuji-Mayi > Kamina
+Goma > Kisangani
+Bukavu > Kalemie
+Pointe-Noire > Brazzaville
+Cabinda > Pointe-Noire
+Matadi > Cabinda
+Libreville > Franceville
+Libreville > Bata > Kribi > Douala > Yaoundé > Ngaoundéré > Garoua > N'Djamena > Moundou > Doba
+Yaoundé > Libreville
+Yaoundé > Bouar > Bangui
+Ngaoundéré > Bouar
+Moundou > Ngaoundéré
+Kapiri Mposhi > Ndola
+Nakonde > Mzuzu > Lilongwe > Blantyre > Tete > Beira
+Chipata > Lilongwe
+Lusaka > Chipata
+Kapiri Mposhi > Lusaka > Livingstone > Hwange > Bulawayo > Beitbridge > Polokwane > Pretoria > Johannesburg
+Lusaka > Harare > Mutare > Beira
+Harare > Bulawayo
+Harare > Tete
+Harare > Beitbridge
+Tete > Nampula > Nacala
+Nampula > Pemba
+Beira > Inhambane > Maputo > Mbombela > Emalahleni > Pretoria
+Emalahleni > Johannesburg
+Maputo > Manzini > Richards Bay > Durban > Johannesburg
+Maputo > Richards Bay
+Manzini > Mbombela
+Luanda > Malanje > Luena
+Luanda > Lobito > Lubango > Oshikango > Tsumeb > Windhoek > Keetmanshoop > Upington > Cape Town
+Lobito > Huambo > Luena
+Huambo > Lubango > Moçâmedes
+Luanda > Matadi
+Windhoek > Walvis Bay
+Windhoek > Gaborone
+Keetmanshoop > Lüderitz
+Tsumeb > Grootfontein > Maun > Francistown > Palapye > Gaborone > Johannesburg > Kimberley > Cape Town
+Grootfontein > Livingstone
+Bulawayo > Francistown
+Johannesburg > Bloemfontein > Port Elizabeth > East London > Durban
+Bloemfontein > Maseru
+Bloemfontein > Kimberley > Upington > Sishen > Kimberley
+Bloemfontein > East London
+Cape Town > Port Elizabeth
+Cape Town > Saldanha Bay
+Toamasina > Antananarivo > Fianarantsoa > Toliara
+Fianarantsoa > Manakara
+Antananarivo > Mahajanga
+Lagos > Ibadan > Minna > Kaduna > Kano > Maradi > Niamey
+Abuja > Minna
+Abuja > Kaduna
+Abuja > Jos > Maiduguri
+Abuja > Ajaokuta > Benin City > Warri > Port Harcourt > Calabar > Douala
+Kano > Maiduguri
+Kano > Zinder > Agadez
+Lagos > Benin City > Enugu > Port Harcourt
+Enugu > Abuja
+Zinder > Maradi
+Lagos > Cotonou > Lomé > Tema > Accra > Takoradi > Abidjan > San Pedro
+Cotonou > Parakou > Niamey > Fada N'Gourma > Ouagadougou > Bobo-Dioulasso > Sikasso > Bamako > Kayes > Tambacounda > Thiès > Dakar
+Lomé > Kara > Fada N'Gourma
+Accra > Kumasi > Tamale > Ouagadougou
+Takoradi > Tarkwa > Kumasi
+Abidjan > Yamoussoukro > Bouaké > Korhogo > Bobo-Dioulasso
+Korhogo > Sikasso
+Bamako > Ségou > Gao > Niamey
+Bamako > Kankan > Kindia > Conakry
+Thiès > Saint-Louis > Nouakchott > Nouadhibou > Dakhla > Laayoune > Agadir > Marrakesh > Casablanca > Rabat > Tangier
+Nouakchott > Zouérat
+Nouakchott > Kayes
+Thiès > Banjul > Ziguinchor > Bissau > Conakry > Freetown > Bo > Monrovia > Buchanan
+Monrovia > Yekepa > San Pedro
+Kankan > Yekepa
+Rabat > Fes > Oujda
+Khouribga > Jorf Lasfar > Casablanca
+Khouribga > Marrakesh
+Tangier > Fes
+Oran > Algiers > Constantine > Annaba > Tunis > Sfax > Gabes > Tripoli > Misrata > Benghazi > Tobruk > Marsa Matruh > Alexandria > Cairo > Asyut > Luxor > Aswan
+Tunis > Gafsa > Sfax
+Tripoli > Sabha
+Oran > Ghardaia > Tamanrasset > Agadez
+Algiers > Ghardaia > Hassi R'Mel
+Ghardaia > Hassi Messaoud > Constantine > Skikda
+Skikda > Annaba
+Alexandria > Port Said > Suez > Cairo > Port Said
+[Pipe]
+Mombasa > Nairobi > Nakuru > Eldoret
+Nakuru > Kisumu
+Bentiu > Khartoum > Port Sudan
+Doba > Kribi
+Dar es Salaam > Ndola
+Beira > Mutare > Harare
+Inhambane > Johannesburg
+Durban > Johannesburg
+Warri > Kaduna
+Port Harcourt > Enugu
+Lagos > Cotonou > Lomé > Tema > Takoradi
+Hassi R'Mel > Oran
+Hassi R'Mel > Skikda
+Hassi Messaoud > Skikda
+Suez > Alexandria
+[Air]
+Kampala > Nairobi > Mombasa
+Kigali > Nairobi > Addis Ababa > Cairo > Tunis > Algiers > Casablanca > Dakar
+Djibouti > Addis Ababa > Khartoum
+Mogadishu > Addis Ababa > Juba
+Bujumbura > Nairobi > Dar es Salaam > Johannesburg > Cape Town
+Addis Ababa > Lagos > Accra > Abidjan > Dakar
+Lagos > Abuja > Kano
+Lagos > Douala > Yaoundé
+Lagos > Johannesburg > Luanda > Kinshasa > Addis Ababa
+Lusaka > Johannesburg > Harare
+Lubumbashi > Johannesburg > Gaborone
+Windhoek > Johannesburg > Maputo
+Kisangani > Kinshasa > Mbandaka
+Kalemie > Lubumbashi
+Kisangani > Goma > Kinshasa > Kananga
+Mbuji-Mayi > Kinshasa
+Blantyre > Johannesburg > Port Louis > Antananarivo
+Victoria > Nairobi > Moroni
+Malabo > Bata
+Zanzibar > Dar es Salaam
+Mindelo > Praia > Dakar
+São Tomé > Libreville
+Agadez > Niamey
+Bamako > Casablanca > Marseille
+Cairo > Dubai > Nairobi > Mumbai
+Doha > Nairobi > Guangzhou
+Addis Ababa > Shanghai
+Addis Ababa > Dubai > Lagos > New York
+Cape Town > Dubai > Johannesburg > Singapore
+Johannesburg > New York
+Accra > Dubai
+Cairo > Mumbai
+[Road]
+Port Louis > Mahébourg
+Moroni > Mitsamiouli
+Victoria > Anse Royale
+São Tomé > Neves
+Praia > Assomada

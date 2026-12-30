@@ -1,0 +1,43 @@
+AFRICA BY RAIL
+==============
+
+Ground survey and district land cover
+--------------------------------------
+
+Contains modified Copernicus Climate Change Service information for 2020.
+© ESA Climate Change Initiative – Land Cover project 2020 and EC C3S Land Cover.
+Neither the European Commission nor ECMWF is responsible for any use of
+the Copernicus information or data it contains.
+
+The land classification uses the 2020 C3S/ESA CCI annual land cover map,
+version 2.1.1, at 300 m nominal resolution. Cover classes were regrouped
+into farms, mosaics, trees, scrub, grass, sparse cover, wetlands, built-up
+areas, bare land, water and ice. The fine layer feeds the 3D district
+view. Regional construction and land-use layers sample a coarser grid.
+
+https://cds.climate.copernicus.eu/datasets/satellite-land-cover
+https://dast.copernicus-climate.eu/documents/satellite-land-cover/D5.3.1_PUGS_ICDR_LC_v2.1.x_PRODUCTS_v1.1.pdf
+https://data.naturalcapitalalliance.stanford.edu/download/global/esa_CCI/ESA-CCI-LULC-300m-P1Y-2020-v2.1.1.tif
+
+Elevations use the 1 arc-minute GMT grid derived from SRTM15+ v2.7,
+Tozer et al. (2019), DOI 10.1029/2019EA000658. The 16 grid-registered
+tiles span Africa and neighbouring areas. Data are filtered with a
+5.2 km full-width Gaussian window and resampled at about 1.85 km at
+the equator. Small ridges and valleys can fall between samples. This
+is a modern relief model. It is independent of the campaign calendar.
+
+https://www.generic-mapping-tools.org/remote-datasets/earth-relief.html
+https://oceania.generic-mapping-tools.org/server/earth/earth_relief/earth_relief_01m_g/
+
+Rivers use Natural Earth 1:50m river centre lines. Source data and
+the lower-resolution fallback terrain grid are documented in CREDITS.txt.
+OpenStreetMap land-use polygons refine the district layer where mapped.
+See NETWORK.txt for geographical coverage and licensing information.
+
+The cost map indicates a relative cost premium for nearby slopes and land.
+Final quotes use the selected alignment, actual changes of elevation,
+water crossings, length, mode, terminal requirements, border costs and
+corridor reuse. Terrain coefficients are game assumptions. Estimates
+represent a company share in constant game dollars. They cannot substitute
+for a site survey, design, permit or bill of quantities. Water detection
+is approximate, especially on coasts, at bridges and for small rivers.

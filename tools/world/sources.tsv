@@ -1,0 +1,528 @@
+mode	from	to	geometry
+Rail	Mombasa	Voi	kenya
+Rail	Voi	Nairobi	kenya
+Rail	Nairobi	Naivasha	manual
+Rail	Nairobi	Nakuru	NE
+Rail	Nakuru	Eldoret	NE
+Rail	Eldoret	Malaba	NE
+Rail	Malaba	Jinja	NE
+Rail	Jinja	Kampala	NE
+Rail	Dar es Salaam	Morogoro	NE
+Rail	Morogoro	Dodoma	NE
+Rail	Dodoma	Tabora	NE
+Rail	Tabora	Kigoma	NE
+Rail	Tabora	Mwanza	NE
+Rail	Dar es Salaam	Mbeya	NE
+Rail	Mbeya	Nakonde	NE
+Rail	Nakonde	Kapiri Mposhi	NE
+Rail	Tanga	Moshi	NE
+Rail	Moshi	Arusha	NE
+Rail	Addis Ababa	Dire Dawa	manual
+Rail	Dire Dawa	Djibouti	manual
+Rail	Port Sudan	Atbara	NE
+Rail	Atbara	Khartoum	NE
+Rail	Khartoum	Wad Madani	NE
+Rail	Khartoum	El Obeid	NE
+Rail	Kinshasa	Matadi	NE
+Rail	Lubumbashi	Kolwezi	NE
+Rail	Kolwezi	Kamina	NE
+Rail	Kamina	Kananga	NE
+Rail	Kananga	Ilebo	NE
+Rail	Kamina	Kalemie	NE
+Rail	Lubumbashi	Ndola	NE
+Rail	Ndola	Kapiri Mposhi	NE
+Rail	Kapiri Mposhi	Lusaka	NE
+Rail	Lusaka	Livingstone	NE
+Rail	Livingstone	Hwange	NE
+Rail	Hwange	Bulawayo	NE
+Rail	Ndola	Kitwe	NE
+Rail	Brazzaville	Pointe-Noire	NE
+Rail	Libreville	Franceville	NE
+Rail	Douala	Yaoundé	NE
+Rail	Yaoundé	Ngaoundéré	NE
+Rail	Lilongwe	Blantyre	NE
+Rail	Blantyre	Nampula	manual
+Rail	Nampula	Nacala	NE
+Rail	Tete	Nampula	manual
+Rail	Tete	Beira	NE
+Rail	Beira	Mutare	NE
+Rail	Mutare	Harare	NE
+Rail	Harare	Bulawayo	NE
+Rail	Maputo	Harare	NE
+Rail	Luanda	Malanje	NE
+Rail	Lobito	Huambo	NE
+Rail	Huambo	Luena	NE
+Rail	Luena	Kolwezi	NE
+Rail	Moçâmedes	Lubango	NE
+Rail	Walvis Bay	Windhoek	namibia
+Rail	Windhoek	Keetmanshoop	namibia
+Rail	Keetmanshoop	Upington	NE
+Rail	Keetmanshoop	Lüderitz	namibia
+Rail	Windhoek	Tsumeb	namibia
+Rail	Tsumeb	Oshikango	namibia
+Rail	Tsumeb	Grootfontein	manual
+Rail	Bulawayo	Francistown	NE
+Rail	Francistown	Palapye	NE
+Rail	Palapye	Gaborone	NE
+Rail	Gaborone	Johannesburg	NE
+Rail	Bulawayo	Beitbridge	NE
+Rail	Beitbridge	Polokwane	manual
+Rail	Polokwane	Pretoria	NE
+Rail	Pretoria	Johannesburg	NE
+Rail	Maputo	Mbombela	NE
+Rail	Mbombela	Emalahleni	NE
+Rail	Emalahleni	Pretoria	NE
+Rail	Mbombela	Manzini	manual
+Rail	Manzini	Richards Bay	NE
+Rail	Richards Bay	Durban	NE
+Rail	Durban	Johannesburg	NE
+Rail	Johannesburg	Bloemfontein	NE
+Rail	Bloemfontein	Port Elizabeth	NE
+Rail	Manzini	Maputo	NE
+Rail	Emalahleni	Richards Bay	NE
+Rail	Johannesburg	Emalahleni	NE
+Rail	Bloemfontein	Maseru	NE
+Rail	Bloemfontein	East London	NE
+Rail	Johannesburg	Kimberley	NE
+Rail	Kimberley	Cape Town	NE
+Rail	Kimberley	Sishen	NE
+Rail	Sishen	Saldanha Bay	NE
+Rail	Kimberley	Upington	NE
+Rail	Cape Town	Saldanha Bay	NE
+Rail	Toamasina	Antananarivo	manual
+Rail	Fianarantsoa	Manakara	NE
+Rail	Lagos	Ibadan	NE
+Rail	Ibadan	Minna	NE
+Rail	Minna	Kaduna	NE
+Rail	Kaduna	Kano	NE
+Rail	Abuja	Kaduna	manual
+Rail	Abidjan	Bouaké	NE
+Rail	Bouaké	Bobo-Dioulasso	NE
+Rail	Bobo-Dioulasso	Ouagadougou	NE
+Rail	Takoradi	Tarkwa	ghana
+Rail	Dakar	Thiès	senegal-and-gambia
+Rail	Conakry	Kindia	NE
+Rail	Buchanan	Yekepa	NE
+Rail	Nouadhibou	Zouérat	NE
+Rail	Marrakesh	Casablanca	NE
+Rail	Casablanca	Rabat	NE
+Rail	Rabat	Tangier	NE
+Rail	Rabat	Fes	NE
+Rail	Fes	Oujda	NE
+Rail	Khouribga	Casablanca	NE
+Rail	Casablanca	Jorf Lasfar	NE
+Rail	Khouribga	Jorf Lasfar	NE
+Rail	Oran	Algiers	NE
+Rail	Algiers	Constantine	NE
+Rail	Constantine	Annaba	NE
+Rail	Constantine	Skikda	NE
+Rail	Tunis	Sfax	NE
+Rail	Sfax	Gabes	NE
+Rail	Gafsa	Sfax	NE
+Rail	Cairo	Alexandria	NE
+Rail	Alexandria	Marsa Matruh	NE
+Rail	Alexandria	Port Said	NE
+Rail	Port Said	Suez	NE
+Rail	Suez	Cairo	NE
+Rail	Cairo	Asyut	NE
+Rail	Asyut	Luxor	NE
+Rail	Luxor	Aswan	NE
+Road	Mombasa	Voi	kenya
+Road	Voi	Nairobi	kenya
+Road	Nairobi	Naivasha	kenya
+Road	Naivasha	Nakuru	kenya
+Road	Nakuru	Eldoret	kenya
+Road	Eldoret	Malaba	kenya
+Road	Malaba	Jinja	NE
+Road	Jinja	Kampala	NE
+Road	Kampala	Mbarara	NE
+Road	Mbarara	Kigali	NE
+Road	Kigali	Rubavu	NE
+Road	Rubavu	Goma	NE
+Road	Goma	Bukavu	NE
+Road	Bukavu	Bujumbura	NE
+Road	Bujumbura	Gitega	NE
+Road	Gitega	Kigali	NE
+Road	Nakuru	Kisumu	kenya
+Road	Kisumu	Malaba	kenya
+Road	Nairobi	Garissa	kenya
+Road	Nairobi	Arusha	NE
+Road	Arusha	Moshi	NE
+Road	Moshi	Tanga	NE
+Road	Tanga	Dar es Salaam	NE
+Road	Dar es Salaam	Morogoro	NE
+Road	Morogoro	Dodoma	NE
+Road	Dodoma	Tabora	NE
+Road	Tabora	Kigoma	NE
+Road	Kisumu	Mwanza	NE
+Road	Mwanza	Tabora	NE
+Road	Mwanza	Kigali	manual
+Road	Mwanza	Mbarara	manual
+Road	Arusha	Dodoma	manual
+Road	Dodoma	Mbeya	NE
+Road	Mbeya	Nakonde	NE
+Road	Nakonde	Kapiri Mposhi	NE
+Road	Morogoro	Mbeya	NE
+Road	Dodoma	Mwanza	NE
+Road	Kigoma	Bujumbura	NE
+Road	Kigoma	Mbeya	NE
+Road	Kampala	Gulu	NE
+Road	Gulu	Juba	NE
+Road	Juba	Bentiu	NE
+Road	Gulu	Eldoret	NE
+Road	Nairobi	Hawassa	NE
+Road	Hawassa	Addis Ababa	NE
+Road	Addis Ababa	Dire Dawa	NE
+Road	Dire Dawa	Djibouti	NE
+Road	Addis Ababa	Mekelle	NE
+Road	Mekelle	Gondar	NE
+Road	Gondar	Khartoum	NE
+Road	Addis Ababa	Gondar	NE
+Road	Addis Ababa	Gambela	NE
+Road	Gambela	Juba	NE
+Road	Mekelle	Djibouti	NE
+Road	Asmara	Massawa	NE
+Road	Asmara	Port Sudan	NE
+Road	Mogadishu	Kismayo	NE
+Road	Mogadishu	Bosaso	NE
+Road	Bosaso	Hargeisa	NE
+Road	Hargeisa	Berbera	NE
+Road	Hargeisa	Djibouti	NE
+Road	Hargeisa	Dire Dawa	NE
+Road	Khartoum	Atbara	NE
+Road	Atbara	Port Sudan	NE
+Road	Atbara	Aswan	manual
+Road	Khartoum	Wad Madani	manual
+Road	Wad Madani	Gondar	NE
+Road	Khartoum	El Obeid	manual
+Road	El Obeid	Nyala	NE
+Road	Nyala	Abéché	NE
+Road	Abéché	N'Djamena	NE
+Road	El Obeid	Bentiu	manual
+Road	Matadi	Kinshasa	NE
+Road	Kolwezi	Lubumbashi	NE
+Road	Lubumbashi	Ndola	NE
+Road	Ndola	Kitwe	NE
+Road	Lubumbashi	Kamina	NE
+Road	Kananga	Mbuji-Mayi	NE
+Road	Mbuji-Mayi	Kamina	NE
+Road	Goma	Kisangani	NE
+Road	Bukavu	Kalemie	NE
+Road	Pointe-Noire	Brazzaville	NE
+Road	Cabinda	Pointe-Noire	manual
+Road	Matadi	Cabinda	manual
+Road	Libreville	Franceville	NE
+Road	Libreville	Bata	manual
+Road	Bata	Kribi	manual
+Road	Kribi	Douala	NE
+Road	Douala	Yaoundé	NE
+Road	Yaoundé	Ngaoundéré	NE
+Road	Ngaoundéré	Garoua	NE
+Road	Garoua	N'Djamena	NE
+Road	N'Djamena	Moundou	manual
+Road	Moundou	Doba	manual
+Road	Yaoundé	Libreville	NE
+Road	Yaoundé	Bouar	NE
+Road	Bouar	Bangui	NE
+Road	Ngaoundéré	Bouar	NE
+Road	Moundou	Ngaoundéré	NE
+Road	Kapiri Mposhi	Ndola	NE
+Road	Nakonde	Mzuzu	NE
+Road	Mzuzu	Lilongwe	NE
+Road	Lilongwe	Blantyre	NE
+Road	Blantyre	Tete	manual
+Road	Tete	Beira	NE
+Road	Chipata	Lilongwe	NE
+Road	Lusaka	Chipata	NE
+Road	Kapiri Mposhi	Lusaka	NE
+Road	Lusaka	Livingstone	NE
+Road	Livingstone	Hwange	NE
+Road	Hwange	Bulawayo	NE
+Road	Bulawayo	Beitbridge	NE
+Road	Beitbridge	Polokwane	NE
+Road	Polokwane	Pretoria	NE
+Road	Pretoria	Johannesburg	NE
+Road	Lusaka	Harare	NE
+Road	Harare	Mutare	NE
+Road	Mutare	Beira	NE
+Road	Harare	Bulawayo	NE
+Road	Harare	Tete	NE
+Road	Harare	Beitbridge	NE
+Road	Tete	Nampula	NE
+Road	Nampula	Nacala	NE
+Road	Nampula	Pemba	NE
+Road	Beira	Inhambane	NE
+Road	Inhambane	Maputo	NE
+Road	Maputo	Mbombela	NE
+Road	Mbombela	Emalahleni	NE
+Road	Emalahleni	Pretoria	NE
+Road	Emalahleni	Johannesburg	NE
+Road	Maputo	Manzini	manual
+Road	Manzini	Richards Bay	NE
+Road	Richards Bay	Durban	NE
+Road	Durban	Johannesburg	NE
+Road	Maputo	Richards Bay	NE
+Road	Manzini	Mbombela	NE
+Road	Luanda	Malanje	NE
+Road	Malanje	Luena	NE
+Road	Luanda	Lobito	NE
+Road	Lobito	Lubango	NE
+Road	Lubango	Oshikango	NE
+Road	Oshikango	Tsumeb	namibia
+Road	Tsumeb	Windhoek	namibia
+Road	Windhoek	Keetmanshoop	namibia
+Road	Keetmanshoop	Upington	NE
+Road	Upington	Cape Town	NE
+Road	Lobito	Huambo	NE
+Road	Huambo	Luena	NE
+Road	Huambo	Lubango	NE
+Road	Lubango	Moçâmedes	NE
+Road	Luanda	Matadi	manual
+Road	Windhoek	Walvis Bay	namibia
+Road	Windhoek	Gaborone	NE
+Road	Keetmanshoop	Lüderitz	namibia
+Road	Tsumeb	Grootfontein	namibia
+Road	Grootfontein	Maun	NE
+Road	Maun	Francistown	manual
+Road	Francistown	Palapye	NE
+Road	Palapye	Gaborone	NE
+Road	Gaborone	Johannesburg	NE
+Road	Johannesburg	Kimberley	NE
+Road	Kimberley	Cape Town	NE
+Road	Grootfontein	Livingstone	NE
+Road	Bulawayo	Francistown	NE
+Road	Johannesburg	Bloemfontein	NE
+Road	Bloemfontein	Port Elizabeth	NE
+Road	Port Elizabeth	East London	NE
+Road	East London	Durban	NE
+Road	Bloemfontein	Maseru	NE
+Road	Bloemfontein	Kimberley	NE
+Road	Kimberley	Upington	NE
+Road	Upington	Sishen	NE
+Road	Sishen	Kimberley	NE
+Road	Bloemfontein	East London	NE
+Road	Cape Town	Port Elizabeth	NE
+Road	Cape Town	Saldanha Bay	NE
+Road	Toamasina	Antananarivo	NE
+Road	Antananarivo	Fianarantsoa	NE
+Road	Fianarantsoa	Toliara	NE
+Road	Fianarantsoa	Manakara	NE
+Road	Antananarivo	Mahajanga	NE
+Road	Lagos	Ibadan	manual
+Road	Ibadan	Minna	NE
+Road	Minna	Kaduna	NE
+Road	Kaduna	Kano	NE
+Road	Kano	Maradi	NE
+Road	Maradi	Niamey	NE
+Road	Abuja	Minna	NE
+Road	Abuja	Kaduna	NE
+Road	Abuja	Jos	NE
+Road	Jos	Maiduguri	NE
+Road	Abuja	Ajaokuta	manual
+Road	Ajaokuta	Benin City	NE
+Road	Benin City	Warri	NE
+Road	Warri	Port Harcourt	NE
+Road	Port Harcourt	Calabar	manual
+Road	Calabar	Douala	manual
+Road	Kano	Maiduguri	NE
+Road	Kano	Zinder	manual
+Road	Zinder	Agadez	NE
+Road	Lagos	Benin City	manual
+Road	Benin City	Enugu	NE
+Road	Enugu	Port Harcourt	NE
+Road	Enugu	Abuja	NE
+Road	Zinder	Maradi	NE
+Road	Lagos	Cotonou	manual
+Road	Cotonou	Lomé	manual
+Road	Lomé	Tema	manual
+Road	Tema	Accra	ghana
+Road	Accra	Takoradi	ghana
+Road	Takoradi	Abidjan	NE
+Road	Abidjan	San Pedro	NE
+Road	Cotonou	Parakou	NE
+Road	Parakou	Niamey	NE
+Road	Niamey	Fada N'Gourma	NE
+Road	Fada N'Gourma	Ouagadougou	NE
+Road	Ouagadougou	Bobo-Dioulasso	NE
+Road	Bobo-Dioulasso	Sikasso	manual
+Road	Sikasso	Bamako	NE
+Road	Bamako	Kayes	NE
+Road	Kayes	Tambacounda	NE
+Road	Tambacounda	Thiès	senegal-and-gambia
+Road	Thiès	Dakar	senegal-and-gambia
+Road	Lomé	Kara	manual
+Road	Kara	Fada N'Gourma	NE
+Road	Accra	Kumasi	ghana
+Road	Kumasi	Tamale	ghana
+Road	Tamale	Ouagadougou	NE
+Road	Takoradi	Tarkwa	ghana
+Road	Tarkwa	Kumasi	ghana
+Road	Abidjan	Yamoussoukro	NE
+Road	Yamoussoukro	Bouaké	manual
+Road	Bouaké	Korhogo	NE
+Road	Korhogo	Bobo-Dioulasso	manual
+Road	Korhogo	Sikasso	NE
+Road	Bamako	Ségou	NE
+Road	Ségou	Gao	NE
+Road	Gao	Niamey	NE
+Road	Bamako	Kankan	NE
+Road	Kankan	Kindia	NE
+Road	Kindia	Conakry	NE
+Road	Thiès	Saint-Louis	senegal-and-gambia
+Road	Saint-Louis	Nouakchott	NE
+Road	Nouakchott	Nouadhibou	NE
+Road	Nouadhibou	Dakhla	manual
+Road	Dakhla	Laayoune	NE
+Road	Laayoune	Agadir	NE
+Road	Agadir	Marrakesh	NE
+Road	Marrakesh	Casablanca	NE
+Road	Casablanca	Rabat	NE
+Road	Rabat	Tangier	NE
+Road	Nouakchott	Zouérat	manual
+Road	Nouakchott	Kayes	NE
+Road	Thiès	Banjul	manual
+Road	Banjul	Ziguinchor	senegal-and-gambia
+Road	Ziguinchor	Bissau	NE
+Road	Bissau	Conakry	manual
+Road	Conakry	Freetown	manual
+Road	Freetown	Bo	NE
+Road	Bo	Monrovia	NE
+Road	Monrovia	Buchanan	manual
+Road	Monrovia	Yekepa	manual
+Road	Yekepa	San Pedro	NE
+Road	Kankan	Yekepa	NE
+Road	Rabat	Fes	NE
+Road	Fes	Oujda	NE
+Road	Khouribga	Jorf Lasfar	NE
+Road	Jorf Lasfar	Casablanca	NE
+Road	Khouribga	Marrakesh	NE
+Road	Tangier	Fes	NE
+Road	Oran	Algiers	NE
+Road	Algiers	Constantine	manual
+Road	Constantine	Annaba	NE
+Road	Annaba	Tunis	NE
+Road	Tunis	Sfax	NE
+Road	Sfax	Gabes	NE
+Road	Gabes	Tripoli	NE
+Road	Tripoli	Misrata	NE
+Road	Misrata	Benghazi	NE
+Road	Benghazi	Tobruk	NE
+Road	Tobruk	Marsa Matruh	NE
+Road	Marsa Matruh	Alexandria	NE
+Road	Alexandria	Cairo	NE
+Road	Cairo	Asyut	NE
+Road	Asyut	Luxor	NE
+Road	Luxor	Aswan	manual
+Road	Tunis	Gafsa	NE
+Road	Gafsa	Sfax	NE
+Road	Tripoli	Sabha	NE
+Road	Oran	Ghardaia	NE
+Road	Ghardaia	Tamanrasset	NE
+Road	Tamanrasset	Agadez	manual
+Road	Algiers	Ghardaia	NE
+Road	Ghardaia	Hassi R'Mel	manual
+Road	Ghardaia	Hassi Messaoud	NE
+Road	Hassi Messaoud	Constantine	NE
+Road	Constantine	Skikda	NE
+Road	Skikda	Annaba	NE
+Road	Alexandria	Port Said	NE
+Road	Port Said	Suez	NE
+Road	Suez	Cairo	NE
+Road	Cairo	Port Said	NE
+Pipe	Mombasa	Nairobi	manual
+Pipe	Nairobi	Nakuru	manual
+Pipe	Nakuru	Eldoret	manual
+Pipe	Nakuru	Kisumu	manual
+Pipe	Bentiu	Khartoum	straight
+Pipe	Khartoum	Port Sudan	straight
+Pipe	Doba	Kribi	manual
+Pipe	Dar es Salaam	Ndola	manual
+Pipe	Beira	Mutare	straight
+Pipe	Mutare	Harare	straight
+Pipe	Inhambane	Johannesburg	manual
+Pipe	Durban	Johannesburg	straight
+Pipe	Warri	Kaduna	straight
+Pipe	Port Harcourt	Enugu	straight
+Pipe	Lagos	Cotonou	manual
+Pipe	Cotonou	Lomé	manual
+Pipe	Lomé	Tema	manual
+Pipe	Tema	Takoradi	manual
+Pipe	Hassi R'Mel	Oran	straight
+Pipe	Hassi R'Mel	Skikda	straight
+Pipe	Hassi Messaoud	Skikda	straight
+Pipe	Suez	Alexandria	straight
+Air	Kampala	Nairobi	straight
+Air	Nairobi	Mombasa	straight
+Air	Kigali	Nairobi	straight
+Air	Nairobi	Addis Ababa	straight
+Air	Addis Ababa	Cairo	straight
+Air	Cairo	Tunis	straight
+Air	Tunis	Algiers	straight
+Air	Algiers	Casablanca	straight
+Air	Casablanca	Dakar	straight
+Air	Djibouti	Addis Ababa	straight
+Air	Addis Ababa	Khartoum	straight
+Air	Mogadishu	Addis Ababa	straight
+Air	Addis Ababa	Juba	straight
+Air	Bujumbura	Nairobi	straight
+Air	Nairobi	Dar es Salaam	straight
+Air	Dar es Salaam	Johannesburg	straight
+Air	Johannesburg	Cape Town	straight
+Air	Addis Ababa	Lagos	straight
+Air	Lagos	Accra	straight
+Air	Accra	Abidjan	straight
+Air	Abidjan	Dakar	straight
+Air	Lagos	Abuja	straight
+Air	Abuja	Kano	straight
+Air	Lagos	Douala	straight
+Air	Douala	Yaoundé	straight
+Air	Lagos	Johannesburg	straight
+Air	Johannesburg	Luanda	straight
+Air	Luanda	Kinshasa	straight
+Air	Kinshasa	Addis Ababa	straight
+Air	Lusaka	Johannesburg	straight
+Air	Johannesburg	Harare	straight
+Air	Lubumbashi	Johannesburg	straight
+Air	Johannesburg	Gaborone	straight
+Air	Windhoek	Johannesburg	straight
+Air	Johannesburg	Maputo	straight
+Air	Kisangani	Kinshasa	straight
+Air	Kinshasa	Mbandaka	straight
+Air	Kalemie	Lubumbashi	straight
+Air	Kisangani	Goma	straight
+Air	Goma	Kinshasa	straight
+Air	Kinshasa	Kananga	straight
+Air	Mbuji-Mayi	Kinshasa	straight
+Air	Blantyre	Johannesburg	straight
+Air	Johannesburg	Port Louis	straight
+Air	Port Louis	Antananarivo	straight
+Air	Victoria	Nairobi	straight
+Air	Nairobi	Moroni	straight
+Air	Malabo	Bata	straight
+Air	Zanzibar	Dar es Salaam	straight
+Air	Mindelo	Praia	straight
+Air	Praia	Dakar	straight
+Air	São Tomé	Libreville	straight
+Air	Agadez	Niamey	straight
+Air	Bamako	Casablanca	straight
+Air	Casablanca	Marseille	straight
+Air	Cairo	Dubai	straight
+Air	Dubai	Nairobi	straight
+Air	Nairobi	Mumbai	straight
+Air	Doha	Nairobi	straight
+Air	Nairobi	Guangzhou	straight
+Air	Addis Ababa	Shanghai	straight
+Air	Addis Ababa	Dubai	straight
+Air	Dubai	Lagos	straight
+Air	Lagos	New York	straight
+Air	Cape Town	Dubai	straight
+Air	Dubai	Johannesburg	straight
+Air	Johannesburg	Singapore	straight
+Air	Johannesburg	New York	straight
+Air	Accra	Dubai	straight
+Air	Cairo	Mumbai	straight
+Road	Port Louis	Mahébourg	manual
+Road	Moroni	Mitsamiouli	manual
+Road	Victoria	Anse Royale	manual
+Road	São Tomé	Neves	manual
+Road	Praia	Assomada	manual
