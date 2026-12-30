@@ -10,3 +10,6 @@
 # The scenario and atlas inventories have byte-specific checksums.
 /game/data/world.json -text
 /game/data/*.tsv -text
+# Stream the two continent-wide map archives through Git LFS.
+game/data/buildings.bin filter=lfs diff=lfs merge=lfs -text
+game/data/network.bin filter=lfs diff=lfs merge=lfs -text

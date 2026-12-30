@@ -17,11 +17,6 @@ Saves/
 *.abr.*
 *.bak
 
-# Large map layers are published with the atlas release.
-# Run tools/Restore-Atlas.ps1 after cloning.
-/game/data/buildings.bin
-/game/data/network.bin
-
 # Private development settings
 .vs/
 .vscode/
